@@ -1,0 +1,108 @@
+<div class="panel" id="pn-integracion-teoria" role="tabpanel" hidden>
+  <div class="legend" aria-label="Colores"><span><i class="dot" style="background:var(--blue)"></i>activo</span><span><i class="dot" style="background:var(--orange)"></i>pasivo</span><span><i class="dot" style="background:var(--purple)"></i>patrimonio</span><span><i class="dot" style="background:var(--green)"></i>ingresos</span><span><i class="dot" style="background:var(--magenta)"></i>gastos</span><span><i class="dot" style="background:var(--amber)"></i>costo de ventas</span><span class="note">En «Leer el enunciado», cada color une una frase con el elemento que afecta.</span></div>
+  <!-- video:integracion -->
+
+  <div class="box">
+    <h3>De qué trata este tema</h3>
+    <p>En el examen parcial casi siempre sale <b>un caso integrado</b>: te dan los saldos iniciales de una empresa y lo que pasó en el periodo, y piden los cuatro estados financieros. Cada estado ya lo viste por separado en los otros temas de esta unidad; aquí se aprende a hacerlos <b>juntos</b>, en orden, y a usar las conexiones entre ellos para comprobar que todo cuadra.</p>
+  </div>
+
+  <div class="box" id="t-int-mapa">
+    <h2 class="t-mo">1. Los cuatro estados y cómo se conectan</h2>
+    <p>Los cuatro estados cuentan la misma historia desde cuatro ángulos:</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Estado</th><th>Pregunta que responde</th><th>Tipo</th></tr></thead>
+      <tbody>
+        <tr><td><b>Estado de resultados (ER)</b></td><td>¿Cuánto <span class="c-ing">ganó</span> o perdió la empresa en el periodo? Ingresos menos <span class="c-gas">gastos</span> <b>devengados</b>.</td><td>De un periodo («del 1 de enero al 31 de diciembre»)</td></tr>
+        <tr><td><b>Estado de cambios en el patrimonio neto (ECPN)</b></td><td>¿Cómo cambió lo que pertenece a los <span class="c-pn">dueños</span>? Aportes, utilidad, reservas, dividendos.</td><td>De un periodo</td></tr>
+        <tr><td><b>Estado de flujo de efectivo (EFE)</b></td><td>¿Cuánto <b>efectivo</b> entró y salió, y por qué? Operación, inversión y financiamiento.</td><td>De un periodo</td></tr>
+        <tr><td><b>Estado de situación financiera (ESF)</b></td><td>¿Qué tiene (<span class="c-act">activo</span>), qué debe (<span class="c-pas">pasivo</span>) y cuánto es de los dueños (<span class="c-pn">patrimonio</span>) al cierre?</td><td>A una fecha («al 31 de diciembre»)</td></tr>
+      </tbody>
+    </table></div>
+    <p>Las conexiones que usarás en todos los casos:</p>
+    <ol>
+      <li>La <span class="c-ing">utilidad neta</span> del ER entra al ECPN en la columna <span class="c-pn">resultados acumulados</span>.</li>
+      <li>La <b>reserva legal</b> se calcula con esa utilidad neta (10 %, con tope de 20 % del capital) y en el ECPN <b>pasa</b> de resultados acumulados a reserva legal: no es gasto, no sale del ER ni del efectivo.</li>
+      <li>Los <b>saldos finales del ECPN</b> son, uno por uno, las cuentas del <span class="c-pn">patrimonio</span> del ESF.</li>
+      <li>El <b>efectivo final del EFE</b> es el <span class="c-act">efectivo</span> del ESF.</li>
+      <li>Lo devengado que no se cobró o pagó queda en el ESF: ventas al crédito → <span class="c-act">cuentas por cobrar</span>; gastos o impuesto sin pagar → <span class="c-pas">pasivos</span>; pagos por adelantado → <span class="c-act">activos</span>.</li>
+    </ol>
+    <div class="math">\[\mo{\text{RA final}}=\mo{\text{RA inicial}}+\ve{\text{utilidad neta}}-\text{reservas}-\text{dividendos declarados}-\text{utilidades capitalizadas}\]</div>
+    <div class="math">\[\az{\text{Activo}}=\na{\text{Pasivo}}+\mo{\text{Patrimonio}}\]</div>
+    <div class="plan-box"><p class="plan-t">Lo que hay que entender</p><ul>
+      <li>El ER y el EFE <b>no</b> dan lo mismo: la utilidad mide lo ganado (devengado); el flujo mide la plata que se movió. Una venta al crédito es ingreso en el ER pero no entra al EFE hasta que se cobra.</li>
+      <li>Los <b>dividendos declarados</b> no son gasto: van en el ECPN. Si todavía no se pagaron, aparecen como <span class="c-pas">dividendos por pagar</span> en el ESF; cuando se pagan, salen en el EFE (financiamiento, criterio del curso).</li>
+      <li>El impuesto a la renta del periodo es gasto del ER; si no se pagó, queda como <span class="c-pas">tributos por pagar</span> (impuesto a la renta por pagar) en el ESF.</li>
+      <li>Trampa de examen: poner la reserva legal como gasto en el ER o como salida de efectivo. La reserva solo reacomoda el patrimonio: el total del patrimonio no cambia.</li>
+    </ul></div>
+    <button class="sim-btn box-link" type="button" data-goto="ex-t-int-mapa">Ver ejemplos de esta parte →</button>
+  </div>
+
+  <div class="box" id="t-int-orden">
+    <h2 class="t-az">2. Orden de trabajo en el caso integrado</h2>
+    <p>Los estados dependen unos de otros, así que el orden importa: el ECPN necesita la utilidad del ER; el ESF necesita el patrimonio del ECPN y el efectivo del EFE.</p>
+    <div class="steps-box"><ol>
+      <li><b>Leer el enunciado</b> y armar una <b>tabla de trabajo</b> con tres columnas por cada dato: qué va al ER (lo devengado), qué va al EFE (lo cobrado o pagado) y qué saldo queda en el ESF.</li>
+      <li><b>Estado de resultados</b>: ventas netas − costo de ventas = utilidad bruta; − gastos de operación (+ otros ingresos de operación) = utilidad operativa; ± partidas financieras = utilidad antes de impuesto; − impuesto a la renta (tasa del enunciado) = <span class="c-ing">utilidad neta</span>.</li>
+      <li><b>Reserva legal</b>: 10 % de la utilidad neta, sin pasar el tope de 20 % del capital (el capital al cierre, después de aportes y capitalizaciones).</li>
+      <li><b>ECPN</b>: saldos iniciales + aportes + utilidad neta ± reservas − dividendos ± capitalizaciones = saldos finales.</li>
+      <li><b>EFE (método directo)</b>: cada cobro y pago en su actividad; saldo inicial + aumento neto = saldo final.</li>
+      <li><b>ESF</b>: saldos iniciales más los movimientos del periodo; patrimonio = saldos finales del ECPN; efectivo = saldo final del EFE.</li>
+      <li><b>Comprobar</b>: activo = pasivo + patrimonio.</li>
+    </ol></div>
+    <div class="plan-box"><p class="plan-t">Lo que hay que entender</p><ul>
+      <li>Si el periodo es un <b>semestre</b> (del 1 de enero al 30 de junio), todo lo que se devenga por tiempo se cuenta solo por los meses del semestre: sueldos, depreciación, seguros, intereses.</li>
+      <li>Cuenta los meses con cuidado: del 1 de marzo al 31 de diciembre son <b>10</b> meses; del 1 de junio al 31 de diciembre, <b>7</b>; del 1 de octubre al 31 de diciembre, <b>3</b>.</li>
+      <li>Cada dato del enunciado se usa en uno, dos o tres estados. Si al final te sobra un dato que no usaste, revisa: casi siempre falta una cuenta en el ESF.</li>
+      <li>Si el enunciado dice «trabaje con números enteros», redondea el impuesto a la renta y la reserva legal a soles enteros y sigue con esas cifras en todos los estados.</li>
+      <li>Criterios del curso: inventario con sistema periódico (costo de ventas = inventario inicial + compras netas − inventario final); alquileres y ganancia por venta de activo en la parte operativa del ER; intereses en partidas financieras; en el EFE, intereses y dividendos pagados en financiamiento y tributos en operación.</li>
+    </ul></div>
+    <button class="sim-btn box-link" type="button" data-goto="ex-t-int-orden">Ver ejemplos de esta parte →</button>
+  </div>
+
+  <div class="box" id="t-int-ajustes">
+    <h2 class="t-ma">3. Lo devengado frente a lo cobrado o pagado</h2>
+    <p>Casi todos los datos de un caso integrado son de este tipo: una parte va al ER, otra al EFE y lo que queda, al ESF. Esta tabla es la que conviene tener en la cabeza:</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Dato</th><th>ER (lo del periodo)</th><th>EFE (lo que se movió)</th><th>ESF al cierre (lo que queda)</th></tr></thead>
+      <tbody>
+        <tr><td>Venta al crédito</td><td><span class="c-ing">Venta completa</span></td><td>Solo lo cobrado (operación)</td><td><span class="c-act">Cuentas por cobrar</span>: lo no cobrado</td></tr>
+        <tr><td>Compra de activo fijo</td><td><span class="c-gas">Depreciación</span> = (costo − valor de rescate) ÷ vida útil × meses ÷ 12</td><td>Lo pagado (inversión)</td><td><span class="c-act">Activo fijo</span> al costo y depreciación acumulada restando; lo no pagado, <span class="c-pas">pasivo</span></td></tr>
+        <tr><td>Alquiler o seguro pagado por adelantado</td><td><span class="c-gas">Gasto</span> de los meses ya usados</td><td>El pago completo (operación)</td><td><span class="c-act">Pagado por adelantado</span>: los meses que faltan (corriente si se usan en los próximos 12 meses; no corriente, el resto)</td></tr>
+        <tr><td>Sueldos o servicios del periodo</td><td><span class="c-gas">Gasto</span> de todos los meses</td><td>Solo lo pagado (operación)</td><td><span class="c-pas">Por pagar</span>: lo pendiente</td></tr>
+        <tr><td>Préstamo recibido</td><td>Nada (no es ingreso)</td><td>Lo recibido y las cuotas pagadas (financiamiento)</td><td><span class="c-pas">Préstamo</span>: el saldo, corriente las cuotas de los próximos 12 meses y no corriente el resto</td></tr>
+        <tr><td>Intereses del préstamo</td><td><span class="c-gas">Gasto financiero</span> de los meses transcurridos</td><td>Los pagados (financiamiento, criterio del curso)</td><td><span class="c-pas">Intereses por pagar</span>: los devengados no pagados</td></tr>
+        <tr><td>Impuesto a la renta</td><td><span class="c-gas">Gasto</span> = tasa × utilidad antes de impuesto</td><td>Los tributos pagados (operación)</td><td><span class="c-pas">Tributos por pagar</span>: saldo inicial − pagos + impuesto del periodo</td></tr>
+        <tr><td>Dividendos declarados</td><td>Nada (no es gasto)</td><td>Los pagados (financiamiento)</td><td><span class="c-pas">Dividendos por pagar</span>: los no pagados; en el ECPN restan de resultados acumulados</td></tr>
+        <tr><td>Aporte de capital en bienes</td><td>Nada</td><td>Nada (no entra efectivo)</td><td>El bien entra al <span class="c-act">activo</span> (mercadería, activo fijo) y sube el <span class="c-pn">capital</span></td></tr>
+      </tbody>
+    </table></div>
+    <div class="plan-box"><p class="plan-t">Lo que hay que entender</p><ul>
+      <li>La <b>depreciación</b> es gasto pero no mueve efectivo: está en el ER y en el ESF (depreciación acumulada), nunca en el EFE.</li>
+      <li>El <b>valor de rescate</b> no se deprecia: primero se resta del costo y luego se divide entre la vida útil.</li>
+      <li>Si el préstamo se paga en cuotas, al cierre se separa en <b>corto plazo</b> (las cuotas que vencen en los 12 meses siguientes) y <b>largo plazo</b> (el resto). Las dos partes suman el saldo que se debe.</li>
+      <li>Aporte en mercadería: en el sistema periódico entra a la mercadería disponible, así que se suma en el costo de ventas junto con el inventario inicial y las compras.</li>
+      <li>Trampa de examen: «el préstamo se recibió» no es ingreso, y «se pagó la cuota» no es gasto; solo los <b>intereses</b> son gasto.</li>
+    </ul></div>
+    <button class="sim-btn box-link" type="button" data-goto="ex-t-int-ajustes">Ver ejemplos de esta parte →</button>
+  </div>
+
+  <div class="box" id="t-int-cuadre">
+    <h2 class="t-ve">4. Comprobaciones y datos «por diferencia»</h2>
+    <p>Tres igualdades te dicen si el caso está bien. Si una falla, hay un error en algún estado.</p>
+    <div class="math">\[\az{\text{Total activo}}=\na{\text{Total pasivo}}+\mo{\text{Total patrimonio}}\]</div>
+    <div class="math">\[\text{Efectivo final del EFE}=\az{\text{Efectivo del ESF}}\qquad\text{Saldos finales del ECPN}=\mo{\text{Patrimonio del ESF}}\]</div>
+    <div class="steps-box"><ol>
+      <li>Si el ESF <b>no cuadra</b>, revisa en este orden: ¿la utilidad neta pasó al ECPN? ¿la reserva legal se restó de resultados acumulados? ¿están los dividendos por pagar, los tributos por pagar y los intereses por pagar? ¿el préstamo (corto + largo plazo) suma el saldo? ¿restaste la depreciación acumulada?</li>
+      <li>Si te dan el <b>efectivo final</b> y falta un cobro o un pago, sale <b>por diferencia</b>: dato que falta = saldo final − saldo inicial − (suma de los flujos conocidos).</li>
+      <li>Si te dan el <b>total del ESF</b> y falta una cuenta, sale por diferencia: cuenta que falta = total − suma de las demás.</li>
+      <li>Si los <b>saldos iniciales</b> del enunciado no cuadran (activo ≠ pasivo + patrimonio), dilo y decide un supuesto razonable; no lo arregles a escondidas.</li>
+    </ol></div>
+    <div class="plan-box"><p class="plan-t">Lo que hay que entender</p><ul>
+      <li>Que el ESF cuadre no prueba que todo esté bien: si pusiste un gasto en la cuenta equivocada del mismo lado, sigue cuadrando. Por eso también se comprueban el efectivo y el patrimonio.</li>
+      <li>Hallar un dato por diferencia es una pregunta frecuente: «se vendió un terreno al contado; halle el efectivo recibido» o «complete el ESF».</li>
+      <li>Si usas decimales en el impuesto o la reserva, puede quedar una diferencia de céntimos entre activo y pasivo + patrimonio. Trabaja con enteros (o con dos decimales en todo) para que cuadre exacto.</li>
+    </ul></div>
+    <button class="sim-btn box-link" type="button" data-goto="ex-t-int-cuadre">Ver ejemplos de esta parte →</button>
+  </div>
+</div>

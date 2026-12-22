@@ -9,40 +9,218 @@
       "school": "Universidad del Pacífico",
       "term": "2026-0",
       "units": [
-        {"n": 1, "title": "Lógica y conjuntos", "short": "Lógica y conjuntos",
-         "topics": ["Lógica proposicional", "Conjuntos y cuantificadores", "Operaciones con conjuntos", "Conjuntos finitos"]},
-        {"n": 2, "title": "Álgebra", "short": "Álgebra",
-         "topics": ["Leyes de exponentes", "Logaritmos", "Productos notables", "Racionalización", "Polinomios", "División de polinomios", "Ecuaciones lineales y cuadráticas", "Valor absoluto", "Sistemas de ecuaciones lineales", "Fracciones parciales"]},
-        {"n": 3, "title": "Inecuaciones", "short": "Inecuaciones",
-         "topics": ["Inecuaciones lineales", "Inecuaciones cuadráticas", "Inecuaciones con radicales", "Inecuaciones racionales"]},
-        {"n": 4, "title": "Parábolas, circunferencias, oferta y demanda", "short": "Parábolas, circunferencias, oferta y demanda",
-         "page": "unidad-4.html"},
-        {"n": 5, "title": "Magnitudes proporcionales, interés, progresiones y sumatorias", "short": "Proporcionalidad, interés, progresiones",
-         "page": "unidad-5.html"},
-        {"n": 6, "label": "Final", "title": "Repaso para el final", "short": "Repaso para el final",
-         "page": "final.html",
-         "build": {
-           "skeleton": "unidad-5.html",
-           "lead": "Repaso para el examen final: todos los ejemplos de magnitudes proporcionales, interés, progresiones y sumatorias, agrupados por tema y con las mismas soluciones de la Unidad 5; el examen final 2024-2 completo, resuelto en la asesoría previa al final, y otros problemas del repaso de clase.",
-           "description": "Repaso para el final de Mate Nive (propedéutico en matemáticas 2026-0): ejemplos resueltos paso a paso de magnitudes proporcionales, interés simple y compuesto, progresiones y sumatorias, el examen final 2024-2 resuelto y otros problemas del repaso de clase.",
-           "keywords": "repaso final, magnitudes proporcionales, interés simple, interés compuesto, progresión aritmética, progresión geométrica, sumatorias, ejemplos resueltos, propedéutico, Universidad del Pacífico",
-           "examples_note": "Los mismos ejemplos de la Unidad 5, con las mismas soluciones. Primero los de la teoría; después, dos por cada tipo de ejercicio (por ejemplo, 9.1 y 9.2 son del mismo tipo). El botón «Teoría» abre la teoría en la Unidad 5.",
-           "topics": [
-             {"id": "magnitudes", "from": "unidad-5.html", "panel": "pn-magnitudes-ejemplos", "sub": "{n} ejemplos resueltos"},
-             {"id": "interes", "from": "unidad-5.html", "panel": "pn-interes-ejemplos", "sub": "{n} ejemplos resueltos"},
-             {"id": "progresiones", "from": "unidad-5.html", "panel": "pn-progresiones-ejemplos", "sub": "{n} ejemplos resueltos"},
-             {"id": "sumatorias", "from": "unidad-5.html", "panel": "pn-sumatorias-ejemplos", "sub": "{n} ejemplos resueltos"},
-             {"id": "ef-2024-2", "name": "Examen final 2024-2", "sub": "{n} preguntas resueltas",
-              "note": "El examen final 2024-2 completo, en el orden del examen, resuelto en la asesoría previa al final y en el repaso de clase. Cada pregunta tiene la misma solución que en su unidad.",
-              "items": [["unidad-4.html", "sl-par-16"], ["final-extra", "sl-rep-ineq"], ["unidad-5.html", "sl-in-8"], ["unidad-5.html", "sl-in-7"],
-                        ["unidad-4.html", "sl-par-15"], ["unidad-5.html", "sl-pr-4"], ["unidad-5.html", "sl-mp-7"], ["unidad-5.html", "sl-mp-8"],
-                        ["unidad-4.html", "sl-od-6"], ["unidad-5.html", "sl-in-9"]]},
-             {"id": "repaso", "name": "Más del repaso", "sub": "{n} problemas resueltos",
-              "note": "Otros problemas que se resolvieron en la asesoría y en el repaso de clase: el arco del teatro (PC4 2023-1) y los ejercicios 4 y 8 de Progresiones de la Unidad 5, y una suma telescópica con logaritmos.",
-              "items": [["unidad-4.html", "sl-par-12"], ["unidad-5.html", "pr4"], ["unidad-5.html", "pr8"], ["final-extra", "sl-rep-log"]]}
-           ],
-           "scripts": ["mate-nive/u4.js", "mate-nive/u5.js"]
-         }}
+        {
+          "n": 1,
+          "title": "Lógica y conjuntos",
+          "short": "Lógica y conjuntos",
+          "topics": [
+            "Lógica proposicional",
+            "Conjuntos y cuantificadores",
+            "Operaciones con conjuntos",
+            "Conjuntos finitos"
+          ]
+        },
+        {
+          "n": 2,
+          "title": "Álgebra",
+          "short": "Álgebra",
+          "topics": [
+            "Leyes de exponentes",
+            "Logaritmos",
+            "Productos notables",
+            "Racionalización",
+            "Polinomios",
+            "División de polinomios",
+            "Ecuaciones lineales y cuadráticas",
+            "Valor absoluto",
+            "Sistemas de ecuaciones lineales",
+            "Fracciones parciales"
+          ]
+        },
+        {
+          "n": 3,
+          "title": "Inecuaciones",
+          "short": "Inecuaciones",
+          "topics": [
+            "Inecuaciones lineales",
+            "Inecuaciones cuadráticas",
+            "Inecuaciones con radicales",
+            "Inecuaciones racionales"
+          ]
+        },
+        {
+          "n": 4,
+          "title": "Parábolas, circunferencias, oferta y demanda",
+          "short": "Parábolas, circunferencias, oferta y demanda",
+          "page": "unidad-4.html"
+        },
+        {
+          "n": 5,
+          "title": "Magnitudes proporcionales, interés, progresiones y sumatorias",
+          "short": "Proporcionalidad, interés, progresiones",
+          "page": "unidad-5.html"
+        },
+        {
+          "n": 6,
+          "label": "Final",
+          "title": "Repaso para el final",
+          "short": "Repaso para el final",
+          "page": "final.html",
+          "build": {
+            "skeleton": "unidad-5.html",
+            "lead": "Repaso para el examen final: todos los ejemplos de magnitudes proporcionales, interés, progresiones y sumatorias, agrupados por tema y con las mismas soluciones de la Unidad 5; el examen final 2024-2 completo, resuelto en la asesoría previa al final, y otros problemas del repaso de clase.",
+            "description": "Repaso para el final de Mate Nive (propedéutico en matemáticas 2026-0): ejemplos resueltos paso a paso de magnitudes proporcionales, interés simple y compuesto, progresiones y sumatorias, el examen final 2024-2 resuelto y otros problemas del repaso de clase.",
+            "keywords": "repaso final, magnitudes proporcionales, interés simple, interés compuesto, progresión aritmética, progresión geométrica, sumatorias, ejemplos resueltos, propedéutico, Universidad del Pacífico",
+            "examples_note": "Los mismos ejemplos de la Unidad 5, con las mismas soluciones. Primero los de la teoría; después, dos por cada tipo de ejercicio (por ejemplo, 9.1 y 9.2 son del mismo tipo). El botón «Teoría» abre la teoría en la Unidad 5.",
+            "topics": [
+              {
+                "id": "magnitudes",
+                "from": "unidad-5.html",
+                "panel": "pn-magnitudes-ejemplos",
+                "sub": "{n} ejemplos resueltos"
+              },
+              {
+                "id": "interes",
+                "from": "unidad-5.html",
+                "panel": "pn-interes-ejemplos",
+                "sub": "{n} ejemplos resueltos"
+              },
+              {
+                "id": "progresiones",
+                "from": "unidad-5.html",
+                "panel": "pn-progresiones-ejemplos",
+                "sub": "{n} ejemplos resueltos"
+              },
+              {
+                "id": "sumatorias",
+                "from": "unidad-5.html",
+                "panel": "pn-sumatorias-ejemplos",
+                "sub": "{n} ejemplos resueltos"
+              },
+              {
+                "id": "ef-2024-2",
+                "name": "Examen final 2024-2",
+                "sub": "{n} preguntas resueltas",
+                "note": "El examen final 2024-2 completo, en el orden del examen, resuelto en la asesoría previa al final y en el repaso de clase. Cada pregunta tiene la misma solución que en su unidad.",
+                "items": [
+                  [
+                    "unidad-4.html",
+                    "sl-par-16"
+                  ],
+                  [
+                    "final-extra",
+                    "sl-rep-ineq"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "sl-in-8"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "sl-in-7"
+                  ],
+                  [
+                    "unidad-4.html",
+                    "sl-par-15"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "sl-pr-4"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "sl-mp-7"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "sl-mp-8"
+                  ],
+                  [
+                    "unidad-4.html",
+                    "sl-od-6"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "sl-in-9"
+                  ]
+                ]
+              },
+              {
+                "id": "repaso",
+                "name": "Más del repaso",
+                "sub": "{n} problemas resueltos",
+                "note": "Otros problemas que se resolvieron en la asesoría y en el repaso de clase: el arco del teatro (PC4 2023-1) y los ejercicios 4 y 8 de Progresiones de la Unidad 5, y una suma telescópica con logaritmos.",
+                "items": [
+                  [
+                    "unidad-4.html",
+                    "sl-par-12"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "pr4"
+                  ],
+                  [
+                    "unidad-5.html",
+                    "pr8"
+                  ],
+                  [
+                    "final-extra",
+                    "sl-rep-log"
+                  ]
+                ]
+              }
+            ],
+            "scripts": [
+              "mate-nive/u4.js",
+              "mate-nive/u5.js"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "funda-conta",
+      "name": "Fundamentos de Contabilidad",
+      "full": "Fundamentos de Contabilidad (160092)",
+      "school": "Universidad del Pacífico",
+      "term": "2027",
+      "units": [
+        {
+          "n": 1,
+          "title": "Ecuación contable y estado de situación financiera",
+          "short": "Ecuación y ESF",
+          "page": "unidad-1.html"
+        },
+        {
+          "n": 2,
+          "title": "Estado de resultados, cambios en el patrimonio y flujo de efectivo",
+          "short": "ER, patrimonio y EFE",
+          "page": "unidad-2.html"
+        },
+        {
+          "n": 3,
+          "title": "Registro de transacciones",
+          "short": "Registro",
+          "page": "unidad-3.html"
+        },
+        {
+          "n": 4,
+          "title": "Ajustes, balance constructivo y cierre",
+          "short": "Ajustes y cierre",
+          "page": "unidad-4.html"
+        },
+        {
+          "n": 5,
+          "title": "Costos, costo-volumen-utilidad y análisis financiero",
+          "short": "Costos, CVU y ratios",
+          "page": "unidad-5.html"
+        },
+        {
+          "n": 6,
+          "title": "Principios contables (PCGA) y repaso del final",
+          "short": "PCGA y final",
+          "page": "unidad-6.html"
+        }
       ]
     }
   ]

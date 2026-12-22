@@ -489,3 +489,120 @@ article.ej.is-done{border-color:color-mix(in srgb,var(--green) 45%,var(--rule))}
 .ucard.soon summary:focus-visible{outline:2px solid var(--blue);outline-offset:-4px;border-radius:12px}
 @media (max-width:560px){.top{flex-wrap:nowrap;align-items:flex-start}.top-btns{flex-wrap:nowrap;flex:none}}
 @media (max-width:480px){.iw-tbl{font-size:.82rem}.iw-tbl th,.iw-tbl td{padding:5px 5px}}
+
+/* ===================== Fundamentos de Contabilidad ===================== */
+/* tablas contables: asientos (table.ctab.asiento), estados financieros (table.ctab.eeff), mayor, balance de comprobación */
+.ctab-wrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+table.ctab{border-collapse:collapse;margin:4px 0;font-size:.93rem;width:auto;min-width:min(100%,440px)}
+.ctab th,.ctab td{padding:5px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.ctab thead th{font-family:var(--f-display);font-size:.76rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.ctab caption{caption-side:top;text-align:left;font-family:var(--f-display);font-weight:700;font-size:.9rem;padding:2px 0 6px;color:var(--ink)}
+.ctab caption small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+.ctab td.n,.ctab th.n,.ctab td.d,.ctab td.h{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctab td.hc{padding-left:34px}                       /* cuenta que va al haber: sangrada */
+.ctab td.i1{padding-left:24px}.ctab td.i2{padding-left:40px}
+.ctab tr.grp td{font-family:var(--f-display);font-weight:700;font-size:.84rem;color:var(--muted);background:var(--paper)}
+.ctab tr.sub td{font-weight:600;border-top:1px solid var(--ink)}
+.ctab tr.tot td{font-weight:700;border-top:2px solid var(--ink);border-bottom:3px double var(--ink)}
+.ctab tr.glosa td{font-style:italic;color:var(--muted);font-size:.85rem;border-bottom:2px solid var(--rule)}
+.ctab tr.hl td{background:var(--amber-soft)}
+.ctab td.num-a{font-family:var(--f-display);font-weight:700;color:var(--muted);white-space:nowrap}
+.ctab.sticky td:first-child,.ctab.sticky th:first-child{position:sticky;left:0;background:var(--sheet);z-index:1}
+.ctab.sticky tr.grp td:first-child{background:var(--paper)}
+.ctab-hint{display:none;font-size:.8rem;color:var(--muted);margin:2px 0 0}
+@media (max-width:640px){.ctab th,.ctab td{padding:4px 6px}table.ctab{font-size:.85rem}.ctab td.hc{padding-left:20px}.ctab-hint{display:block}}
+/* elemento de cada cuenta (criterio del curso): Act, Act-, Pas, Pn, Ing, Ing-, Gas, CCV */
+.el{display:inline-block;font-family:var(--f-display);font-weight:700;font-size:.7rem;line-height:1.35;padding:0 6px;border-radius:4px;border:1px solid currentColor;white-space:nowrap;vertical-align:1px}
+.el.act,.c-act{color:var(--blue)}.el.pas,.c-pas{color:var(--orange)}.el.pn,.c-pn{color:var(--purple)}
+.el.ing,.c-ing{color:var(--green)}.el.gas,.c-gas{color:var(--magenta)}.el.ccv,.c-ccv{color:var(--amber)}
+/* cuentas T */
+.ctas-t{display:flex;flex-wrap:wrap;gap:14px 18px;margin:4px 0}
+.cta-t{flex:1 1 200px;max-width:300px;font-size:.92rem}
+.cta-t .t-nom{font-family:var(--f-display);font-weight:700;text-align:center;border-bottom:2px solid var(--ink);padding-bottom:3px}
+.cta-t .t-dh{display:grid;grid-template-columns:1fr 1fr;font-family:var(--f-display);font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.cta-t .t-dh span:first-child{text-align:left}.cta-t .t-dh span:last-child{text-align:right}
+.cta-t .t-cuerpo{display:grid;grid-template-columns:1fr 1fr}
+.cta-t .t-d,.cta-t .t-h{display:flex;flex-direction:column;gap:2px;padding:4px 0;font-variant-numeric:tabular-nums}
+.cta-t .t-d{border-right:2px solid var(--ink);padding-right:8px;text-align:right}
+.cta-t .t-h{padding-left:8px;text-align:right}
+.cta-t .t-d small,.cta-t .t-h small{color:var(--muted);font-size:.72rem;margin-right:4px}
+.cta-t .t-saldo{border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;font-weight:700;padding-top:3px}
+.cta-t .t-saldo span:first-child{text-align:right;padding-right:10px}.cta-t .t-saldo span:last-child{text-align:right}
+/* ecuación contable en vivo */
+.ecu{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-family:var(--f-display);font-weight:700}
+.ecu .ecu-b{border:1.5px solid currentColor;border-radius:8px;padding:4px 10px;text-align:center}
+.ecu .ecu-b small{display:block;font-weight:500;font-size:.72rem;opacity:.8}
+/* video de la teoría */
+.vid video{width:100%;max-width:880px;aspect-ratio:16/9;border-radius:8px;background:#111;display:block}
+.vid .vid-meta{font-size:.85rem;color:var(--muted)}
+
+/* u3: Unidad 3 de Fundamentos de Contabilidad (registro de transacciones) y arreglo de .ctab frente a reglas globales (.n, td:first-child) */
+.u-ccv{color:var(--amber)}
+.cta-t .t-sum{font-weight:500;color:var(--muted);border-top:1px dashed var(--rule)}
+.ctab th.n,.ctab td.n{border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:5px 10px;font-weight:inherit}
+.ctab tr.tot td.n,.ctab tr.sub td.n{font-weight:700}
+.ctab td:first-child{white-space:normal;font-family:inherit;font-weight:inherit}
+.ctab td.num-a{font-family:var(--f-display);font-weight:700;white-space:nowrap}
+.ctab.cuadre{min-width:0}
+@media (max-width:640px){.ctab th.n,.ctab td.n{padding:4px 6px}}
+/* u4: Fundamentos de Contabilidad, Unidad 4 (hoja de trabajo ancha, línea de meses, orden del cierre) */
+.ctab.ws{font-size:.82rem;min-width:0}
+.ctab.ws th,.ctab.ws td{padding:4px 7px}
+.ctab.ws thead th{font-size:.66rem;white-space:normal;text-align:center;vertical-align:bottom}
+.ctab.ws thead tr:first-child th{border-bottom:1px solid var(--rule)}
+.ctab.ws td:first-child{min-width:150px;max-width:230px}
+.ctab.ws td.n:nth-child(even){border-left:1px solid var(--rule)}
+.ws-hint{display:block}
+details.ws-ck{margin:4px 0 10px;font-size:.85rem}
+details.ws-ck summary{cursor:pointer;color:var(--muted)}
+.u4-mes-row{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 10px}
+.u4-mes{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:38px;height:34px;border-radius:5px;font-size:.72rem;line-height:1.1;border:1.5px solid currentColor;vertical-align:middle}
+.u4-mes i{font-style:normal;font-size:.6rem;opacity:.8}
+.u4-leg .u4-mes{min-width:18px;height:14px}
+.u4-gas{color:var(--magenta);background:color-mix(in srgb,var(--magenta) 18%,transparent)}
+.u4-ing{color:var(--green);background:color-mix(in srgb,var(--green) 18%,transparent)}
+.u4-act{color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,transparent)}
+.u4-pas{color:var(--orange);background:color-mix(in srgb,var(--orange) 10%,transparent)}
+.u4-orden{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.u4-orden .iw-op{flex:1 1 220px}
+.u4-orden-ok{flex:1 1 100%;margin:6px 0 0;padding-left:1.4em;font-size:.9rem;color:var(--muted)}
+.iw-tbl.u4-ws td{text-align:right}
+.ctab.ws thead tr:nth-child(2) th:first-child{position:static}
+@media (max-width:400px){body.u4p .tab{padding:8px 3px;font-size:.8rem}}
+.u4-err td:first-child{white-space:normal;min-width:8em;max-width:15em}
+/* u6: Fundamentos de Contabilidad, Unidad 6 (alternativas de opción múltiple, revisión de alternativas y simulacro) */
+.enun ol.u6-alts{margin:6px 0 0;padding-left:1.6em;display:flex;flex-direction:column;gap:3px}
+table.u6-mini td:first-child{text-align:left;white-space:normal;min-width:10em}
+table.u6-mini td+td{white-space:nowrap;text-align:right}
+.alt-rev{list-style:none;margin:4px 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.alt-rev li{position:relative;padding:6px 10px 6px 30px;border-radius:8px;background:var(--paper);border:1px solid var(--rule)}
+.alt-rev li::before{position:absolute;left:10px;top:6px;font-family:var(--f-display);font-weight:800}
+.alt-rev li.ok{background:var(--green-soft);border-color:var(--green)}
+.alt-rev li.ok::before{content:"✓";color:var(--green)}
+.alt-rev li.no::before{content:"✗";color:var(--red)}
+.sim{display:flex;flex-direction:column;gap:14px}
+.sim-q{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.sim-n{margin:0;font-family:var(--f-display);font-weight:700;font-size:.85rem}
+.sim-src{font-weight:500;color:var(--muted);margin-left:6px}
+.iw-ops.sim-ops{grid-template-columns:1fr}
+.sim-ops .iw-op{text-align:left;font-size:.95rem}
+.iw-op.sel{border-color:var(--purple);background:var(--purple-soft)}
+.sim-btns{display:flex;gap:8px;flex-wrap:wrap}
+.sim-res{background:var(--blue-soft);border-radius:10px;padding:10px 14px}
+.sim-res p{margin:4px 0}
+#iw-pc-quiz .iw-q,#iw-pc-utilidad .iw-q,#iw-fin-calc .iw-q{overflow-wrap:anywhere}
+/* u1: Funda Conta unidad 1 (tablas de efectos y plantillas en móvil) */
+.ctab.efx td{vertical-align:top}
+.ctab.efx .fx{display:block;margin:0 0 4px}
+.ctab.efx .fx b{white-space:nowrap;font-weight:600}
+@media (max-width:560px){.ctab.efx{font-size:.88em;table-layout:fixed;width:100%}.ctab.efx th:first-child{width:2.6em}.ctab.efx td{hyphens:auto}.ctab.efx .fx b{display:block}.ctab.efx td,.ctab.efx th{padding-left:5px;padding-right:5px}.ctab.plant{font-size:.86em}}
+.ctab.plant thead th{white-space:normal;min-width:5.5em;max-width:8.5em;vertical-align:bottom}.ctab.plant td.nota{min-width:18em;font-size:.92em;color:var(--muted)}
+/* cinco pestañas a 360 px: más juntas y, si aun así no entran, se deslizan en vez de ensanchar la página (todas las páginas) */
+@media (max-width:400px){.tab{padding:8px 3px;font-size:.8rem;min-width:0}.tabs{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}}
+
+/* u2: unidad 2 de Fundamentos de Contabilidad · los cuatro estados del interactivo de «integracion», en cuadrícula */
+.int-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px 16px;margin:10px 0}
+.int-grid .ctab{min-width:0;width:100%;font-size:.86rem}
+.int-grid .ctab caption{font-size:.84rem}
+/* barras de seis o más unidades (Fundamentos de Contabilidad): en pantallas anchas entran sin deslizar, con el nombre en dos líneas */
+@media (min-width:700px){.units:has(.unit:nth-child(6)) .unit{min-width:0;padding:8px 10px}.units:has(.unit:nth-child(6)) .unit .u-t{white-space:normal;overflow:visible;line-height:1.3}}

@@ -1,0 +1,4 @@
+/* u2 integracion: los cuatro estados del interactivo, en cuadrícula */
+.int-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px 16px;margin:10px 0}
+.int-grid .ctab{min-width:0;width:100%;font-size:.86rem}
+.int-grid .ctab caption{font-size:.84rem}

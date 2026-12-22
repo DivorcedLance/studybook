@@ -1,0 +1,832 @@
+<div class="panel" id="pn-integracion-ejemplos" role="tabpanel" hidden>
+  <div class="legend" aria-label="Colores"><span><i class="dot" style="background:var(--blue)"></i>activo</span><span><i class="dot" style="background:var(--orange)"></i>pasivo</span><span><i class="dot" style="background:var(--purple)"></i>patrimonio</span><span><i class="dot" style="background:var(--green)"></i>ingresos</span><span><i class="dot" style="background:var(--magenta)"></i>gastos</span><span><i class="dot" style="background:var(--amber)"></i>costo de ventas</span><span class="note">En los estados, el color de cada cuenta es el de su elemento.</span></div>
+  <p class="dif-leg"><span class="dif-leg-t">Dificultad:</span><span class="it"><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span> un solo estado o una sola conexión</span><span class="it"><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span> dos o tres estados conectados</span><span class="it"><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span> el caso completo con los cuatro estados</span></p>
+  <div class="box"><h3>Ejemplos de práctica</h3><p>Primero están los ejemplos de la teoría. Después hay un ejemplo parecido a cada ejercicio (por ejemplo, 2.1 se parece al ejercicio 2), más corto y con cifras nuevas que cuadran.</p></div>
+  <div class="jump" aria-label="Ir a los ejemplos"><button data-go="grp-integracion-teo">Teoría</button><button data-go="ex-int1-1">1</button><button data-go="ex-int2-1">2</button><button data-go="ex-int3-1">3</button><button data-go="ex-int4-1">4</button><button data-go="ex-int5-1">5</button><button data-go="ex-int6-1">6</button><button data-go="ex-int7-1">7</button></div>
+
+  <h2 class="ex-group" id="grp-integracion-teo">Ejemplos de la teoría</h2>
+  <article class="ej ex ex-teo" id="ex-t-int-mapa">
+    <div class="ej-head"><span class="num">T1</span><h3>De la utilidad neta al patrimonio del ESF</h3><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-mapa" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-int-mapa">Ver la teoría ↑</button></span></div>
+    <div class="enun">Comercial Lima S.A.C. empezó 2025 con capital S/&nbsp;200&nbsp;000, reserva legal S/&nbsp;30&nbsp;000 y resultados acumulados S/&nbsp;50&nbsp;000. Su estado de resultados de 2025 muestra una utilidad neta de S/&nbsp;60&nbsp;000. Se declararon dividendos por S/&nbsp;20&nbsp;000, de los que se pagaron S/&nbsp;12&nbsp;000 en diciembre. ¿Cuánto es el patrimonio al 31/12/2025 y dónde aparece cada dato?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Reserva legal</p>
+      <div class="math">\[10\%\times\ve{60\,000}=6\,000\qquad\text{tope}=20\%\times200\,000=40\,000;\ 30\,000+6\,000=36\,000\le40\,000\ \checkmark\]</div>
+      <p class="paso">Paso 2 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Comercial Lima S.A.C.<small>Estado de cambios en el patrimonio neto · por el año 2025 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2025</td><td class="n">200&nbsp;000</td><td class="n">30&nbsp;000</td><td class="n">50&nbsp;000</td><td class="n">280&nbsp;000</td></tr>
+<tr><td>Utilidad neta del ejercicio</td><td class="n">—</td><td class="n">—</td><td class="n">60&nbsp;000</td><td class="n">60&nbsp;000</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">6&nbsp;000</td><td class="n">(6&nbsp;000)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n">—</td><td class="n">—</td><td class="n">(20&nbsp;000)</td><td class="n">(20&nbsp;000)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">200&nbsp;000</td><td class="n">36&nbsp;000</td><td class="n">84&nbsp;000</td><td class="n">320&nbsp;000</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td class="n">320&nbsp;000</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 3 · Dónde aparece cada dato</p>
+      <ul><li>Utilidad neta 60 000: última línea del ER y fila del ECPN.</li><li>Reserva legal 6 000: solo en el ECPN (y su saldo, 36 000, en el ESF).</li><li>Dividendos 20 000: en el ECPN; los pagados (12 000) en el EFE, financiamiento; los no pagados (8 000) como <span class="c-pas">dividendos por pagar</span> en el ESF.</li><li>Patrimonio del ESF: 200 000 + 36 000 + 84 000 = 320 000.</li></ul>
+    </div>
+    <div class="resp"><b>Respuesta</b>Patrimonio S/&nbsp;320&nbsp;000 (capital 200&nbsp;000, reserva legal 36&nbsp;000, resultados acumulados 84&nbsp;000); dividendos por pagar S/&nbsp;8&nbsp;000.</div>
+  </article>
+
+  <article class="ej ex ex-teo" id="ex-t-int-orden">
+    <div class="ej-head"><span class="num">T2</span><h3>Un caso integrado corto, en orden</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-orden" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-int-orden">Ver la teoría ↑</button></span></div>
+    <div class="enun">Librería Norte S.A.C. tenía al 01/01/2025: efectivo S/&nbsp;30&nbsp;000, mercadería S/&nbsp;20&nbsp;000, capital S/&nbsp;40&nbsp;000 y resultados acumulados S/&nbsp;10&nbsp;000. En 2025: compró mercadería al contado por S/&nbsp;60&nbsp;000; vendió S/&nbsp;100&nbsp;000 (S/&nbsp;80&nbsp;000 al contado y S/&nbsp;20&nbsp;000 al crédito); el inventario final fue S/&nbsp;25&nbsp;000; pagó sueldos por S/&nbsp;18&nbsp;000; el 01/07 compró al contado un equipo de S/&nbsp;12&nbsp;000 (vida útil 5 años, sin valor de rescate); el 01/10 recibió un préstamo de S/&nbsp;20&nbsp;000 a pagar en 2027, con interés de 1&nbsp;% mensual que se paga al vencimiento; declaró y pagó dividendos por S/&nbsp;5&nbsp;000. Impuesto a la renta: 30&nbsp;%. Elabore los cuatro estados.</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Estado de resultados</p>
+      <p>Depreciación: 12 000 ÷ 5 = 2 400 al año, por 6 meses = 1 200. Intereses: 20 000 × 1 % × 3 meses = 600 (devengados, no pagados).</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Librería Norte S.A.C.<small>Estado de resultados · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas netas</td><td class="n">100&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Costo de ventas (20 000 + 60 000 − 25 000)</td><td class="n">(55&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">45&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Sueldos</td><td class="n">(18&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Depreciación del equipo (6 meses)</td><td class="n">(1&nbsp;200)</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">25&nbsp;800</td></tr>
+<tr><td class="i1 c-gas">Gastos por intereses (3 meses)</td><td class="n">(600)</td></tr>
+<tr class="sub"><td>Utilidad antes de impuesto a la renta</td><td class="n">25&nbsp;200</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (30 %)</td><td class="n">(7&nbsp;560)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">17&nbsp;640</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 2 · Reserva legal y ECPN</p>
+      <p>Reserva legal: 10 % × 17 640 = 1 764 (tope 20 % × 40 000 = 8 000, no se pasa).</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Librería Norte S.A.C.<small>Estado de cambios en el patrimonio neto · por el año 2025 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2025</td><td class="n">40&nbsp;000</td><td class="n">—</td><td class="n">10&nbsp;000</td><td class="n">50&nbsp;000</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">17&nbsp;640</td><td class="n">17&nbsp;640</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">1&nbsp;764</td><td class="n">(1&nbsp;764)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados y pagados</td><td class="n">—</td><td class="n">—</td><td class="n">(5&nbsp;000)</td><td class="n">(5&nbsp;000)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">40&nbsp;000</td><td class="n">1&nbsp;764</td><td class="n">20&nbsp;876</td><td class="n">62&nbsp;640</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td class="n">62&nbsp;640</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 3 · Estado de flujo de efectivo</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Librería Norte S.A.C.<small>Estado de flujo de efectivo · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobro de ventas al contado</td><td class="n">80&nbsp;000</td></tr>
+<tr><td class="i1">Pago de compras al contado</td><td class="n">(60&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos</td><td class="n">(18&nbsp;000)</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">2&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Actividades de inversión</td></tr>
+<tr><td class="i1">Compra de equipo</td><td class="n">(12&nbsp;000)</td></tr>
+<tr class="sub"><td>Inversión</td><td class="n">(12&nbsp;000)</td></tr>
+<tr class="grp"><td colspan="2">Actividades de financiamiento</td></tr>
+<tr><td class="i1">Préstamo recibido</td><td class="n">20&nbsp;000</td></tr>
+<tr><td class="i1">Pago de dividendos</td><td class="n">(5&nbsp;000)</td></tr>
+<tr class="sub"><td>Financiamiento</td><td class="n">15&nbsp;000</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">5&nbsp;000</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">30&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">35&nbsp;000</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">35&nbsp;000</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 4 · Estado de situación financiera y comprobación</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Librería Norte S.A.C.<small>Estado de situación financiera · al 31 de diciembre de 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">35&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">20&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">25&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Equipo</td><td class="n">12&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(1&nbsp;200)</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">90&nbsp;800</td></tr>
+<tr class="grp"><td colspan="2">Pasivo</td></tr>
+<tr><td class="i1 c-pas">Intereses por pagar</td><td class="n">600</td></tr>
+<tr><td class="i1 c-pas">Impuesto a la renta por pagar</td><td class="n">7&nbsp;560</td></tr>
+<tr><td class="i1 c-pas">Préstamo bancario (largo plazo)</td><td class="n">20&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">28&nbsp;160</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">40&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">1&nbsp;764</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">20&nbsp;876</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">62&nbsp;640</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">90&nbsp;800</td></tr>
+</tbody></table></div>
+      <p>Lo que no se cobró (20 000) queda en cuentas por cobrar; lo que no se pagó (intereses e impuesto) queda en el pasivo.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;17&nbsp;640; patrimonio S/&nbsp;62&nbsp;640; efectivo final S/&nbsp;35&nbsp;000; total activo = pasivo + patrimonio = S/&nbsp;90&nbsp;800.</div>
+  </article>
+
+  <article class="ej ex ex-teo" id="ex-t-int-ajustes">
+    <div class="ej-head"><span class="num">T3</span><h3>Cuatro datos repartidos en ER, EFE y ESF</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-ajustes" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-int-ajustes">Ver la teoría ↑</button></span></div>
+    <div class="enun">Cierre al 31/12/2025. (a) El 01/04 se pagó un seguro anual de S/&nbsp;24&nbsp;000. (b) Los sueldos son S/&nbsp;5&nbsp;000 al mes y el de diciembre se paga en enero. (c) El 01/07 se recibió un préstamo de S/&nbsp;48&nbsp;000 en 24 cuotas mensuales iguales desde el 01/08. (d) El 01/04 se compró al contado un equipo de S/&nbsp;30&nbsp;000 con valor de rescate de 10&nbsp;% y vida útil de 6 años. ¿Qué va en cada estado?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Cálculos</p>
+      <ul><li>(a) Seguro: 24 000 ÷ 12 = 2 000 al mes; de abril a diciembre, 9 meses = 18 000.</li><li>(b) Sueldos: 5 000 × 12 = 60 000; pagados 11 meses = 55 000.</li><li>(c) Cuota: 48 000 ÷ 24 = 2 000; pagadas agosto a diciembre, 5 cuotas = 10 000; saldo 38 000: las 12 cuotas de 2026 (24 000) son corto plazo y el resto (14 000), largo plazo.</li><li>(d) Depreciación: (30 000 − 3 000) ÷ 6 = 4 500 al año; × 9/12 = 3 375.</li></ul>
+      <p class="paso">Paso 2 · Tabla de trabajo</p>
+      <div class="tbl"><table><thead><tr><th>Dato</th><th>ER</th><th>EFE</th><th>ESF al 31/12/2025</th></tr></thead><tbody>
+        <tr><td>(a) Seguro</td><td>Gasto 18 000</td><td>Operación (24 000)</td><td><span class="c-act">Seguro pagado por adelantado</span> 6 000</td></tr>
+        <tr><td>(b) Sueldos</td><td>Gasto 60 000</td><td>Operación (55 000)</td><td><span class="c-pas">Sueldos por pagar</span> 5 000</td></tr>
+        <tr><td>(c) Préstamo</td><td>— (los intereses irían aparte)</td><td>Financiamiento +48 000 y (10 000)</td><td><span class="c-pas">Préstamo</span>: corto plazo 24 000, largo plazo 14 000</td></tr>
+        <tr><td>(d) Equipo</td><td>Depreciación 3 375</td><td>Inversión (30 000)</td><td><span class="c-act">Equipo</span> 30 000 y depreciación acumulada (3 375)</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>ER: gastos 18&nbsp;000 + 60&nbsp;000 + 3&nbsp;375. EFE: (24&nbsp;000) y (55&nbsp;000) en operación, (30&nbsp;000) en inversión, +48&nbsp;000 y (10&nbsp;000) en financiamiento. ESF: seguro adelantado 6&nbsp;000, sueldos por pagar 5&nbsp;000, préstamo 24&nbsp;000 + 14&nbsp;000, equipo neto 26&nbsp;625.</div>
+  </article>
+
+  <article class="ej ex ex-teo" id="ex-t-int-cuadre">
+    <div class="ej-head"><span class="num">T4</span><h3>Datos que salen por diferencia</h3><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-cuadre" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-int-cuadre">Ver la teoría ↑</button></span></div>
+    <div class="enun">Taller Ica S.A.C. empezó 2025 con S/&nbsp;18&nbsp;000 de efectivo y lo terminó con S/&nbsp;41&nbsp;500. Sus actividades de operación generaron S/&nbsp;35&nbsp;000. Compró una maquinaria al contado por S/&nbsp;50&nbsp;000 y vendió un vehículo al contado (no se sabe por cuánto). Recibió un préstamo de S/&nbsp;20&nbsp;000, pagó dividendos por S/&nbsp;8&nbsp;000 e intereses por S/&nbsp;1&nbsp;500. (a) ¿Cuánto cobró por el vehículo? (b) Su ESF al cierre tiene total activo S/&nbsp;250&nbsp;000, total pasivo S/&nbsp;90&nbsp;000, capital S/&nbsp;120&nbsp;000 y reserva legal S/&nbsp;8&nbsp;000. ¿Cuánto son los resultados acumulados?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · El cobro por el vehículo</p>
+      <div class="math">\[x=41\,500-18\,000-35\,000-(20\,000-8\,000-1\,500)-(-50\,000)=\am{28\,000}\]</div>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Taller Ica S.A.C.<small>Estado de flujo de efectivo · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr><td class="i1">Efectivo neto de las actividades de operación</td><td class="n">35&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Actividades de inversión</td></tr>
+<tr><td class="i1">Compra de maquinaria</td><td class="n">(50&nbsp;000)</td></tr>
+<tr><td class="i1">Venta del vehículo (dato que falta)</td><td class="n">28&nbsp;000</td></tr>
+<tr class="sub"><td>Inversión</td><td class="n">(22&nbsp;000)</td></tr>
+<tr class="grp"><td colspan="2">Actividades de financiamiento</td></tr>
+<tr><td class="i1">Préstamo recibido</td><td class="n">20&nbsp;000</td></tr>
+<tr><td class="i1">Pago de dividendos</td><td class="n">(8&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de intereses</td><td class="n">(1&nbsp;500)</td></tr>
+<tr class="sub"><td>Financiamiento</td><td class="n">10&nbsp;500</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">23&nbsp;500</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">18&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">41&nbsp;500</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF (dato)</td><td class="n">41&nbsp;500</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 2 · Resultados acumulados</p>
+      <div class="math">\[\mo{\text{RA}}=250\,000-90\,000-120\,000-8\,000=\am{32\,000}\]</div>
+    </div>
+    <div class="resp"><b>Respuesta</b>(a) S/&nbsp;28&nbsp;000. (b) S/&nbsp;32&nbsp;000.</div>
+  </article>
+
+  <h2 class="ex-group" id="grp-integracion-ej">Parecidos a los ejercicios</h2>
+  <article class="ej ex" id="ex-int1-1">
+    <div class="ej-head"><span class="num">1.1</span><h3>Electro Sur: los cuatro estados de un año</h3><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-orden t-int-ajustes" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="int1">Parecido al ejercicio 1 ↑</button></span></div>
+    <div class="enun">
+      <p>Electro Sur S.A.C. presenta al 31/12/2024: efectivo S/&nbsp;80&nbsp;000, cuentas por cobrar S/&nbsp;10&nbsp;000, mercadería S/&nbsp;60&nbsp;000, cuentas por pagar comerciales S/&nbsp;15&nbsp;000, otras cuentas por pagar S/&nbsp;800 (la luz de diciembre), capital S/&nbsp;100&nbsp;000, reserva legal S/&nbsp;4&nbsp;000 y resultados acumulados S/&nbsp;30&nbsp;200. En 2025:</p>
+      <ol>
+        <li>01/04: compra al contado de un activo fijo de S/&nbsp;36&nbsp;000, valor de rescate 10&nbsp;%, vida útil 6 años.</li>
+        <li>01/05: pago adelantado de S/&nbsp;9&nbsp;600 por 12 meses de alquiler.</li>
+        <li>01/08: aporte de los accionistas de S/&nbsp;10&nbsp;000 en efectivo y S/&nbsp;20&nbsp;000 en mercadería.</li>
+        <li>Compras de mercadería al contado S/&nbsp;120&nbsp;000. Ventas: S/&nbsp;200&nbsp;000 al contado y S/&nbsp;40&nbsp;000 al crédito, con margen de 50&nbsp;% sobre el costo.</li>
+        <li>Luz S/&nbsp;800 al mes, se paga el mes siguiente; sueldos S/&nbsp;3&nbsp;000 al mes, pagados a fin de mes.</li>
+        <li>Dividendos declarados por S/&nbsp;10&nbsp;000, que se pagarán en 2026.</li>
+        <li>01/10: préstamo de S/&nbsp;24&nbsp;000 en 12 cuotas mensuales desde el 01/11, con interés de 12&nbsp;% anual sobre el capital inicial que se paga con la cuota del mes siguiente.</li>
+      </ol>
+      <p>Impuesto a la renta 29.5&nbsp;%; reserva legal 10&nbsp;%. Trabaje con enteros. Elabore los cuatro estados de 2025.</p>
+    </div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Cálculos de lo devengado</p>
+      <ul>
+        <li>Costo de ventas: 240 000 ÷ 1.5 = 160 000; inventario final = 60 000 + 20 000 + 120 000 − 160 000 = 40 000.</li>
+        <li>Depreciación: (36 000 − 3 600) ÷ 6 = 5 400 al año; × 9/12 = 4 050.</li>
+        <li>Alquiler: 800 al mes; mayo a diciembre, 8 meses = 6 400; quedan 3 200 por adelantado (4 meses de 2026, corriente).</li>
+        <li>Luz: 800 × 12 = 9 600 de gasto; se pagan diciembre 2024 a noviembre 2025 (también 9 600) y queda por pagar la de diciembre.</li>
+        <li>Préstamo: cuota 2 000; interés 24 000 × 12 % ÷ 12 = 240 al mes; gasto de octubre a diciembre = 720; pagados octubre y noviembre = 480; quedan 10 cuotas (20 000), todas en los próximos 12 meses: corto plazo.</li>
+      </ul>
+      <p class="paso">Paso 2 · Estado de resultados</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Electro Sur S.A.C.<small>Estado de resultados · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas netas (200 000 + 40 000)</td><td class="n">240&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Costo de ventas</td></tr>
+<tr><td class="i1 c-ccv">Inventario inicial</td><td class="n">60&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Mercadería aportada</td><td class="n">20&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Compras</td><td class="n">120&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Inventario final</td><td class="n">(40&nbsp;000)</td></tr>
+<tr class="sub"><td>Costo de ventas</td><td class="n">(160&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">80&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Gastos de operación</td></tr>
+<tr><td class="i1 c-gas">Sueldos</td><td class="n">(36&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Luz</td><td class="n">(9&nbsp;600)</td></tr>
+<tr><td class="i1 c-gas">Alquiler (8 meses)</td><td class="n">(6&nbsp;400)</td></tr>
+<tr><td class="i1 c-gas">Depreciación (9 meses)</td><td class="n">(4&nbsp;050)</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">23&nbsp;950</td></tr>
+<tr><td class="i1 c-gas">Gastos por intereses (3 meses)</td><td class="n">(720)</td></tr>
+<tr class="sub"><td>Utilidad antes de impuesto a la renta</td><td class="n">23&nbsp;230</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (29.5 %)</td><td class="n">(6&nbsp;853)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">16&nbsp;377</td></tr>
+</tbody></table></div>
+      <p>Impuesto: 23 230 × 29.5 % = 6 852.85 ≈ 6 853. Reserva legal: 10 % × 16 377 = 1 637.7 ≈ 1 638 (tope 20 % × 130 000 = 26 000).</p>
+      <p class="paso">Paso 3 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Electro Sur S.A.C.<small>Estado de cambios en el patrimonio neto · por el año 2025 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2025</td><td class="n">100&nbsp;000</td><td class="n">4&nbsp;000</td><td class="n">30&nbsp;200</td><td class="n">134&nbsp;200</td></tr>
+<tr><td>Aporte en efectivo</td><td class="n">10&nbsp;000</td><td class="n">—</td><td class="n">—</td><td class="n">10&nbsp;000</td></tr>
+<tr><td>Aporte en mercadería</td><td class="n">20&nbsp;000</td><td class="n">—</td><td class="n">—</td><td class="n">20&nbsp;000</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">16&nbsp;377</td><td class="n">16&nbsp;377</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">1&nbsp;638</td><td class="n">(1&nbsp;638)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n">—</td><td class="n">—</td><td class="n">(10&nbsp;000)</td><td class="n">(10&nbsp;000)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">130&nbsp;000</td><td class="n">5&nbsp;638</td><td class="n">34&nbsp;939</td><td class="n">170&nbsp;577</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td class="n">170&nbsp;577</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 4 · EFE</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Electro Sur S.A.C.<small>Estado de flujo de efectivo · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobro de ventas al contado</td><td class="n">200&nbsp;000</td></tr>
+<tr><td class="i1">Pago de compras al contado</td><td class="n">(120&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos</td><td class="n">(36&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de luz (diciembre 2024 a noviembre 2025)</td><td class="n">(9&nbsp;600)</td></tr>
+<tr><td class="i1">Pago del alquiler adelantado</td><td class="n">(9&nbsp;600)</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">24&nbsp;800</td></tr>
+<tr class="grp"><td colspan="2">Actividades de inversión</td></tr>
+<tr><td class="i1">Compra de activo fijo</td><td class="n">(36&nbsp;000)</td></tr>
+<tr class="sub"><td>Inversión</td><td class="n">(36&nbsp;000)</td></tr>
+<tr class="grp"><td colspan="2">Actividades de financiamiento</td></tr>
+<tr><td class="i1">Aporte en efectivo</td><td class="n">10&nbsp;000</td></tr>
+<tr><td class="i1">Préstamo recibido</td><td class="n">24&nbsp;000</td></tr>
+<tr><td class="i1">Pago de cuotas (noviembre y diciembre)</td><td class="n">(4&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de intereses (octubre y noviembre)</td><td class="n">(480)</td></tr>
+<tr class="sub"><td>Financiamiento</td><td class="n">29&nbsp;520</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">18&nbsp;320</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">80&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">98&nbsp;320</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">98&nbsp;320</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 5 · ESF</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Electro Sur S.A.C.<small>Estado de situación financiera · al 31 de diciembre de 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo corriente</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">98&nbsp;320</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">50&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">40&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Alquiler pagado por adelantado</td><td class="n">3&nbsp;200</td></tr>
+<tr class="sub"><td>Total activo corriente</td><td class="n">191&nbsp;520</td></tr>
+<tr class="grp"><td colspan="2">Activo no corriente</td></tr>
+<tr><td class="i1 c-act">Activo fijo</td><td class="n">36&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(4&nbsp;050)</td></tr>
+<tr class="sub"><td>Total activo no corriente</td><td class="n">31&nbsp;950</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">223&nbsp;470</td></tr>
+<tr class="grp"><td colspan="2">Pasivo corriente</td></tr>
+<tr><td class="i1 c-pas">Cuentas por pagar comerciales</td><td class="n">15&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Otras cuentas por pagar (luz de diciembre)</td><td class="n">800</td></tr>
+<tr><td class="i1 c-pas">Intereses por pagar</td><td class="n">240</td></tr>
+<tr><td class="i1 c-pas">Impuesto a la renta por pagar</td><td class="n">6&nbsp;853</td></tr>
+<tr><td class="i1 c-pas">Dividendos por pagar</td><td class="n">10&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Préstamo bancario (10 cuotas)</td><td class="n">20&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">52&nbsp;893</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">130&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">5&nbsp;638</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">34&nbsp;939</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">170&nbsp;577</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">223&nbsp;470</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;16&nbsp;377; patrimonio S/&nbsp;170&nbsp;577; efectivo final S/&nbsp;98&nbsp;320; total activo = pasivo + patrimonio = S/&nbsp;223&nbsp;470.</div>
+  </article>
+
+  <article class="ej ex" id="ex-int2-1">
+    <div class="ej-head"><span class="num">2.1</span><h3>Textos Andinos: completar los estados</h3><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-cuadre t-int-mapa" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="int2">Parecido al ejercicio 2 ↑</button></span></div>
+    <div class="enun">
+      <p>Textos Andinos S.A. empezó 2025 con efectivo S/&nbsp;20&nbsp;000, tributos por pagar S/&nbsp;15&nbsp;000, capital S/&nbsp;300&nbsp;000, reserva legal S/&nbsp;10&nbsp;000 y resultados acumulados S/&nbsp;90&nbsp;000. Su ER preliminar muestra ventas netas S/&nbsp;900&nbsp;000, costo de ventas S/&nbsp;600&nbsp;000, gastos operativos registrados S/&nbsp;180&nbsp;000 (sueldos 120&nbsp;000 y otros 60&nbsp;000) y utilidad en venta de un vehículo S/&nbsp;10&nbsp;000. Falta registrar la depreciación del año, S/&nbsp;40&nbsp;000.</p>
+      <p>En el año: se pagaron sueldos por S/&nbsp;120&nbsp;000 y otros gastos por S/&nbsp;52&nbsp;000; se cobraron S/&nbsp;880&nbsp;000 a clientes y se pagaron S/&nbsp;610&nbsp;000 a proveedores; se pagaron los tributos pendientes (S/&nbsp;15&nbsp;000); se capitalizaron utilidades por S/&nbsp;50&nbsp;000; un accionista aportó un activo fijo de S/&nbsp;40&nbsp;000; se declararon y pagaron dividendos por S/&nbsp;25&nbsp;000; se recibió un préstamo de largo plazo de S/&nbsp;30&nbsp;000 y se pagaron S/&nbsp;6&nbsp;000 de intereses; se compró al contado un activo fijo de S/&nbsp;70&nbsp;000 y se vendió el vehículo al contado. Impuesto a la renta 30&nbsp;%; reserva legal 10&nbsp;%.</p>
+      <p>El ESF al 31/12/2025 muestra: efectivo 47&nbsp;000, cuentas por cobrar 70&nbsp;000, inventarios 110&nbsp;000, propiedad, planta y equipo 450&nbsp;000, depreciación acumulada (80&nbsp;000), cuentas por pagar comerciales 60&nbsp;000 y préstamo de largo plazo 30&nbsp;000; faltan tributos por pagar, cuentas por pagar diversas y el patrimonio. Complete el ER, el ECPN y el ESF, y elabore el EFE hallando cuánto se cobró por el vehículo.</p>
+    </div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Completar el ER</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Textos Andinos S.A.<small>Estado de resultados · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas netas</td><td class="n">900&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Costo de ventas</td><td class="n">(600&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">300&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Sueldos</td><td class="n">(120&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Otros gastos operativos</td><td class="n">(60&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Depreciación (faltaba)</td><td class="n">(40&nbsp;000)</td></tr>
+<tr><td class="i1 c-ing">Utilidad en venta de vehículo</td><td class="n">10&nbsp;000</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">90&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Gastos financieros (intereses)</td><td class="n">(6&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad antes de impuesto a la renta</td><td class="n">84&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (30 %)</td><td class="n">(25&nbsp;200)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">58&nbsp;800</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 2 · Reserva legal y ECPN</p>
+      <p>Capital final: 300 000 + 40 000 + 50 000 = 390 000; tope 78 000. Reserva: 10 % × 58 800 = 5 880.</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Textos Andinos S.A.<small>Estado de cambios en el patrimonio neto · por el año 2025 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2025</td><td class="n">300&nbsp;000</td><td class="n">10&nbsp;000</td><td class="n">90&nbsp;000</td><td class="n">400&nbsp;000</td></tr>
+<tr><td>Aporte en activo fijo</td><td class="n">40&nbsp;000</td><td class="n">—</td><td class="n">—</td><td class="n">40&nbsp;000</td></tr>
+<tr><td>Capitalización de utilidades</td><td class="n">50&nbsp;000</td><td class="n">—</td><td class="n">(50&nbsp;000)</td><td class="n">0</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">58&nbsp;800</td><td class="n">58&nbsp;800</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">5&nbsp;880</td><td class="n">(5&nbsp;880)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados y pagados</td><td class="n">—</td><td class="n">—</td><td class="n">(25&nbsp;000)</td><td class="n">(25&nbsp;000)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">390&nbsp;000</td><td class="n">15&nbsp;880</td><td class="n">67&nbsp;920</td><td class="n">473&nbsp;800</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td class="n">473&nbsp;800</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 3 · Completar el ESF</p>
+      <p>Tributos por pagar = 15 000 − 15 000 + 25 200 = 25 200. Cuentas por pagar diversas = 60 000 − 52 000 = 8 000.</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Textos Andinos S.A.<small>Estado de situación financiera · al 31 de diciembre de 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">47&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">70&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Inventarios</td><td class="n">110&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Propiedad, planta y equipo</td><td class="n">450&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(80&nbsp;000)</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">597&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Pasivo</td></tr>
+<tr><td class="i1 c-pas">Tributos por pagar</td><td class="n">25&nbsp;200</td></tr>
+<tr><td class="i1 c-pas">Cuentas por pagar comerciales</td><td class="n">60&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Cuentas por pagar diversas</td><td class="n">8&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Préstamo bancario (largo plazo)</td><td class="n">30&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">123&nbsp;200</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">390&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">15&nbsp;880</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">67&nbsp;920</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">473&nbsp;800</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">597&nbsp;000</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 4 · EFE con el dato por diferencia</p>
+      <div class="math">\[x=47\,000-20\,000-83\,000-(-1\,000)-(-70\,000)=\am{15\,000}\]</div>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Textos Andinos S.A.<small>Estado de flujo de efectivo · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobranza a clientes</td><td class="n">880&nbsp;000</td></tr>
+<tr><td class="i1">Pago a proveedores</td><td class="n">(610&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de tributos</td><td class="n">(15&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos</td><td class="n">(120&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de otros gastos operativos</td><td class="n">(52&nbsp;000)</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">83&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Actividades de inversión</td></tr>
+<tr><td class="i1">Compra de activo fijo</td><td class="n">(70&nbsp;000)</td></tr>
+<tr><td class="i1">Venta del vehículo (por diferencia)</td><td class="n">15&nbsp;000</td></tr>
+<tr class="sub"><td>Inversión</td><td class="n">(55&nbsp;000)</td></tr>
+<tr class="grp"><td colspan="2">Actividades de financiamiento</td></tr>
+<tr><td class="i1">Préstamo recibido</td><td class="n">30&nbsp;000</td></tr>
+<tr><td class="i1">Pago de intereses</td><td class="n">(6&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de dividendos</td><td class="n">(25&nbsp;000)</td></tr>
+<tr class="sub"><td>Financiamiento</td><td class="n">(1&nbsp;000)</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">27&nbsp;000</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">20&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">47&nbsp;000</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">47&nbsp;000</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;58&nbsp;800; tributos por pagar S/&nbsp;25&nbsp;200; diversas S/&nbsp;8&nbsp;000; capital 390&nbsp;000, reserva legal 15&nbsp;880, resultados acumulados 67&nbsp;920; cobro por el vehículo S/&nbsp;15&nbsp;000.</div>
+  </article>
+
+  <article class="ej ex" id="ex-int3-1">
+    <div class="ej-head"><span class="num">3.1</span><h3>Móvil Plus: un semestre con préstamo trimestral y reservas</h3><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-ajustes t-er-reserva" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="int3">Parecido al ejercicio 3 ↑</button></span></div>
+    <div class="enun">
+      <p>Móvil Plus S.A.C. vende celulares. Saldos al 31/12/2025: efectivo S/&nbsp;150&nbsp;000, mercadería S/&nbsp;200&nbsp;000, equipo S/&nbsp;120&nbsp;000 (comprado el 01/01/2025, vida útil 10 años), depreciación acumulada (S/&nbsp;12&nbsp;000), capital S/&nbsp;300&nbsp;000, reserva legal S/&nbsp;56&nbsp;000 y resultados acumulados S/&nbsp;102&nbsp;000. Del 1 de enero al 30 de junio de 2026:</p>
+      <ol>
+        <li>Vendió 2&nbsp;000 celulares a S/&nbsp;400; le devolvieron 50. Al cierre, el 20&nbsp;% de las ventas netas está pendiente de cobro.</li>
+        <li>Compró mercadería por S/&nbsp;500&nbsp;000 y pagó fletes por S/&nbsp;10&nbsp;000; al cierre debe a proveedores el 10&nbsp;% de las compras. Inventario final: 1&nbsp;000 celulares a S/&nbsp;230.</li>
+        <li>El 01/03 pagó un seguro anual de S/&nbsp;24&nbsp;000. Sueldos: S/&nbsp;20&nbsp;000 al mes, pagados a fin de mes.</li>
+        <li>El 01/01 recibió un préstamo de S/&nbsp;200&nbsp;000 a pagar en 2 años con cuotas trimestrales iguales; interés trimestral de 3&nbsp;% sobre la deuda, pagado con cada cuota.</li>
+        <li>Se acordó una reserva estatutaria de 5&nbsp;% de la utilidad neta y dividendos por S/&nbsp;30&nbsp;000 que se pagarán en agosto.</li>
+      </ol>
+      <p>Impuesto a la renta 29.5&nbsp;%; trabaje con enteros. Elabore los cuatro estados del semestre.</p>
+    </div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Lo devengado en el semestre</p>
+      <ul>
+        <li>Ventas netas: 800 000 − 20 000 = 780 000; por cobrar 156 000; cobrado 624 000.</li>
+        <li>Costo de ventas: 200 000 + 500 000 + 10 000 − 230 000 = 480 000. A proveedores se pagó 450 000.</li>
+        <li>Seguro: 2 000 al mes × 4 meses (marzo a junio) = 8 000; quedan 16 000 por adelantado.</li>
+        <li>Depreciación: 120 000 ÷ 10 ÷ 2 = 6 000.</li>
+        <li>Préstamo: 8 cuotas de 25 000. Interés del 1.er trimestre: 3 % × 200 000 = 6 000; del 2.º: 3 % × 175 000 = 5 250. Quedan 6 cuotas: 4 en los próximos 12 meses (100 000, corto plazo) y 2 después (50 000, largo plazo).</li>
+      </ul>
+      <p class="paso">Paso 2 · ER</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Móvil Plus S.A.C.<small>Estado de resultados · del 1 de enero al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas brutas (2 000 × 400)</td><td class="n">800&nbsp;000</td></tr>
+<tr><td class="i1 c-ing">Devoluciones (50 × 400)</td><td class="n">(20&nbsp;000)</td></tr>
+<tr class="sub"><td>Ventas netas</td><td class="n">780&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Costo de ventas</td></tr>
+<tr><td class="i1 c-ccv">Inventario inicial</td><td class="n">200&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Compras</td><td class="n">500&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Fletes sobre compras</td><td class="n">10&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Inventario final (1 000 × 230)</td><td class="n">(230&nbsp;000)</td></tr>
+<tr class="sub"><td>Costo de ventas</td><td class="n">(480&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">300&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Gastos de operación</td></tr>
+<tr><td class="i1 c-gas">Sueldos (6 meses)</td><td class="n">(120&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Seguro (marzo a junio)</td><td class="n">(8&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Depreciación del equipo (medio año)</td><td class="n">(6&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">166&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Gastos por intereses (6 000 + 5 250)</td><td class="n">(11&nbsp;250)</td></tr>
+<tr class="sub"><td>Utilidad antes de impuesto a la renta</td><td class="n">154&nbsp;750</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (29.5 %)</td><td class="n">(45&nbsp;651)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">109&nbsp;099</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 3 · Reservas y ECPN</p>
+      <p>Tope de la reserva legal: 20 % × 300 000 = 60 000; ya hay 56 000, así que solo se agregan <b>4 000</b> (aunque el 10 % daría 10 910). Reserva estatutaria: 5 % × 109 099 = 5 454.95 ≈ 5 455.</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Móvil Plus S.A.C.<small>Estado de cambios en el patrimonio neto · del 1 de enero al 30 de junio de 2026 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Reserva estatutaria</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2026</td><td class="n">300&nbsp;000</td><td class="n">56&nbsp;000</td><td class="n">—</td><td class="n">102&nbsp;000</td><td class="n">458&nbsp;000</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">109&nbsp;099</td><td class="n">109&nbsp;099</td></tr>
+<tr><td>Reserva legal (hasta el tope)</td><td class="n">—</td><td class="n">4&nbsp;000</td><td class="n">—</td><td class="n">(4&nbsp;000)</td><td class="n">0</td></tr>
+<tr><td>Reserva estatutaria (5 %)</td><td class="n">—</td><td class="n">—</td><td class="n">5&nbsp;455</td><td class="n">(5&nbsp;455)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">(30&nbsp;000)</td><td class="n">(30&nbsp;000)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">300&nbsp;000</td><td class="n">60&nbsp;000</td><td class="n">5&nbsp;455</td><td class="n">171&nbsp;644</td><td class="n">537&nbsp;099</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td></td><td class="n">537&nbsp;099</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 4 · EFE</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Móvil Plus S.A.C.<small>Estado de flujo de efectivo · del 1 de enero al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobro a clientes</td><td class="n">624&nbsp;000</td></tr>
+<tr><td class="i1">Pago a proveedores</td><td class="n">(450&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de fletes</td><td class="n">(10&nbsp;000)</td></tr>
+<tr><td class="i1">Pago del seguro anual</td><td class="n">(24&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos</td><td class="n">(120&nbsp;000)</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">20&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Actividades de inversión</td></tr>
+<tr><td class="i1">Sin movimientos</td><td class="n">0</td></tr>
+<tr class="sub"><td>Inversión</td><td class="n">0</td></tr>
+<tr class="grp"><td colspan="2">Actividades de financiamiento</td></tr>
+<tr><td class="i1">Préstamo recibido</td><td class="n">200&nbsp;000</td></tr>
+<tr><td class="i1">Pago de 2 cuotas</td><td class="n">(50&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de intereses</td><td class="n">(11&nbsp;250)</td></tr>
+<tr class="sub"><td>Financiamiento</td><td class="n">138&nbsp;750</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">158&nbsp;750</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">150&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">308&nbsp;750</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">308&nbsp;750</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 5 · ESF</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Móvil Plus S.A.C.<small>Estado de situación financiera · al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo corriente</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">308&nbsp;750</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">156&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">230&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Seguro pagado por adelantado</td><td class="n">16&nbsp;000</td></tr>
+<tr class="sub"><td>Total activo corriente</td><td class="n">710&nbsp;750</td></tr>
+<tr class="grp"><td colspan="2">Activo no corriente</td></tr>
+<tr><td class="i1 c-act">Equipo</td><td class="n">120&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(18&nbsp;000)</td></tr>
+<tr class="sub"><td>Total activo no corriente</td><td class="n">102&nbsp;000</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">812&nbsp;750</td></tr>
+<tr class="grp"><td colspan="2">Pasivo corriente</td></tr>
+<tr><td class="i1 c-pas">Cuentas por pagar comerciales</td><td class="n">50&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Impuesto a la renta por pagar</td><td class="n">45&nbsp;651</td></tr>
+<tr><td class="i1 c-pas">Dividendos por pagar</td><td class="n">30&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Préstamo bancario (corto plazo: 4 cuotas)</td><td class="n">100&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo corriente</td><td class="n">225&nbsp;651</td></tr>
+<tr class="grp"><td colspan="2">Pasivo no corriente</td></tr>
+<tr><td class="i1 c-pas">Préstamo bancario (largo plazo: 2 cuotas)</td><td class="n">50&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">275&nbsp;651</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">300&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">60&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva estatutaria</td><td class="n">5&nbsp;455</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">171&nbsp;644</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">537&nbsp;099</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">812&nbsp;750</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;109&nbsp;099; reserva legal +4&nbsp;000 (llega a 60&nbsp;000); reserva estatutaria 5&nbsp;455; patrimonio S/&nbsp;537&nbsp;099; efectivo final S/&nbsp;308&nbsp;750; total activo S/&nbsp;812&nbsp;750.</div>
+  </article>
+
+  <article class="ej ex" id="ex-int4-1">
+    <div class="ej-head"><span class="num">4.1</span><h3>Bici Norte: alquiler cobrado por adelantado, comisiones y capitalización</h3><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-ajustes t-pn-aportes" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="int4">Parecido al ejercicio 4 ↑</button></span></div>
+    <div class="enun">
+      <p>Bici Norte S.A.C. tiene al 31/12/2024: efectivo S/&nbsp;40&nbsp;000, mercadería S/&nbsp;50&nbsp;000, equipo S/&nbsp;100&nbsp;000 con depreciación acumulada (S/&nbsp;20&nbsp;000), capital S/&nbsp;120&nbsp;000, reserva legal S/&nbsp;10&nbsp;000 y resultados acumulados S/&nbsp;40&nbsp;000. En 2025: vendió S/&nbsp;300&nbsp;000 (60&nbsp;% al contado y 40&nbsp;% al crédito) y al cierre no ha cobrado el 20&nbsp;% de las ventas al crédito; el gasto por incobrables es el 5&nbsp;% del saldo final de cuentas por cobrar; pagó comisiones de 3&nbsp;% de las ventas, salvo S/&nbsp;1&nbsp;500 pendientes; compró mercadería al contado por S/&nbsp;160&nbsp;000 y el inventario final fue S/&nbsp;60&nbsp;000; el 1 de enero cobró S/&nbsp;12&nbsp;000 por alquilar un ambiente durante 2 años; pagó sueldos por S/&nbsp;48&nbsp;000; el equipo se deprecia 10&nbsp;% anual. Impuesto a la renta 30&nbsp;%. Al cierre se acordó una reserva estatutaria de 5&nbsp;%, capitalizar el 10&nbsp;% de la utilidad neta y dividendos de S/&nbsp;15&nbsp;000 a pagar en 2026. Elabore los cuatro estados.</p>
+    </div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Lo que cambia respecto de un caso simple</p>
+      <ul>
+        <li>El alquiler <b>cobrado</b> por adelantado es lo contrario de un pago adelantado: entra todo el efectivo (12 000), pero solo un año es ingreso (6 000); el otro año es un <span class="c-pas">pasivo</span> (la empresa debe el uso del ambiente).</li>
+        <li>Ventas al crédito: 40 % × 300 000 = 120 000; por cobrar 20 % = 24 000; cobrado 276 000. Incobrables: 5 % × 24 000 = 1 200 (gasto, sin salida de efectivo).</li>
+        <li>Comisiones: 3 % × 300 000 = 9 000; pagadas 7 500.</li>
+      </ul>
+      <p class="paso">Paso 2 · ER</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Bici Norte S.A.C.<small>Estado de resultados · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas netas</td><td class="n">300&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Costo de ventas (50 000 + 160 000 − 60 000)</td><td class="n">(150&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">150&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Sueldos</td><td class="n">(48&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Comisiones (3 %)</td><td class="n">(9&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Incobrables (5 % de 24 000)</td><td class="n">(1&nbsp;200)</td></tr>
+<tr><td class="i1 c-gas">Depreciación del equipo</td><td class="n">(10&nbsp;000)</td></tr>
+<tr><td class="i1 c-ing">Ingreso por alquiler (1 de 2 años)</td><td class="n">6&nbsp;000</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">87&nbsp;800</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (30 %)</td><td class="n">(26&nbsp;340)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">61&nbsp;460</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 3 · Reservas, capitalización y ECPN</p>
+      <p>Con la utilidad neta 61 460: reserva legal 6 146; reserva estatutaria 3 073; capitalización 6 146 (pasa de resultados acumulados a capital). Tope de la reserva legal: 20 % × 126 146 = 25 229, no se pasa.</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Bici Norte S.A.C.<small>Estado de cambios en el patrimonio neto · por el año 2025 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Reserva estatutaria</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2025</td><td class="n">120&nbsp;000</td><td class="n">10&nbsp;000</td><td class="n">—</td><td class="n">40&nbsp;000</td><td class="n">170&nbsp;000</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">61&nbsp;460</td><td class="n">61&nbsp;460</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">6&nbsp;146</td><td class="n">—</td><td class="n">(6&nbsp;146)</td><td class="n">0</td></tr>
+<tr><td>Reserva estatutaria (5 %)</td><td class="n">—</td><td class="n">—</td><td class="n">3&nbsp;073</td><td class="n">(3&nbsp;073)</td><td class="n">0</td></tr>
+<tr><td>Capitalización (10 %)</td><td class="n">6&nbsp;146</td><td class="n">—</td><td class="n">—</td><td class="n">(6&nbsp;146)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">(15&nbsp;000)</td><td class="n">(15&nbsp;000)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">126&nbsp;146</td><td class="n">16&nbsp;146</td><td class="n">3&nbsp;073</td><td class="n">71&nbsp;095</td><td class="n">216&nbsp;460</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td></td><td class="n">216&nbsp;460</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 4 · EFE</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Bici Norte S.A.C.<small>Estado de flujo de efectivo · por el año 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobro a clientes</td><td class="n">276&nbsp;000</td></tr>
+<tr><td class="i1">Pago de compras al contado</td><td class="n">(160&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos</td><td class="n">(48&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de comisiones</td><td class="n">(7&nbsp;500)</td></tr>
+<tr><td class="i1">Cobro del alquiler por adelantado (2 años)</td><td class="n">12&nbsp;000</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">72&nbsp;500</td></tr>
+<tr><td class="i1">Inversión y financiamiento: sin movimientos</td><td class="n">0</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">72&nbsp;500</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">40&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">112&nbsp;500</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">112&nbsp;500</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 5 · ESF</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Bici Norte S.A.C.<small>Estado de situación financiera · al 31 de diciembre de 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">112&nbsp;500</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">24&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Estimación para incobrables</td><td class="n">(1&nbsp;200)</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">60&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Equipo</td><td class="n">100&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(30&nbsp;000)</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">265&nbsp;300</td></tr>
+<tr class="grp"><td colspan="2">Pasivo corriente</td></tr>
+<tr><td class="i1 c-pas">Impuesto a la renta por pagar</td><td class="n">26&nbsp;340</td></tr>
+<tr><td class="i1 c-pas">Comisiones por pagar</td><td class="n">1&nbsp;500</td></tr>
+<tr><td class="i1 c-pas">Alquiler cobrado por adelantado</td><td class="n">6&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Dividendos por pagar</td><td class="n">15&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">48&nbsp;840</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">126&nbsp;146</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">16&nbsp;146</td></tr>
+<tr><td class="i1 c-pn">Reserva estatutaria</td><td class="n">3&nbsp;073</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">71&nbsp;095</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">216&nbsp;460</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">265&nbsp;300</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;61&nbsp;460; patrimonio S/&nbsp;216&nbsp;460; efectivo final S/&nbsp;112&nbsp;500; total activo = pasivo + patrimonio = S/&nbsp;265&nbsp;300.</div>
+  </article>
+
+  <article class="ej ex" id="ex-int5-1">
+    <div class="ej-head"><span class="num">5.1</span><h3>Juguetes Lima: anticipo de clientes y cuentas provisionadas</h3><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-ajustes t-er-ventas" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="int5">Parecido al ejercicio 5 ↑</button></span></div>
+    <div class="enun">
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Juguetes Lima S.A.C.<small>Saldos · al 1 de enero de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">50&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">30&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Estimación de cobranza dudosa</td><td class="n">(5&nbsp;000)</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">40&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Equipo</td><td class="n">60&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(12&nbsp;000)</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">163&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Pasivo y patrimonio</td></tr>
+<tr><td class="i1 c-pas">Cuentas por pagar comerciales</td><td class="n">20&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Anticipos de clientes</td><td class="n">15&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">100&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">8&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">20&nbsp;000</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">163&nbsp;000</td></tr>
+</tbody></table></div>
+      <p>Del 1 de enero al 30 de junio de 2026: se cobran las cuentas por cobrar que no estaban provisionadas y se paga la deuda con proveedores. Las ventas fueron S/&nbsp;200&nbsp;000: S/&nbsp;15&nbsp;000 se cubrieron con el anticipo del cliente, S/&nbsp;30&nbsp;000 quedan por cobrar y el resto se cobró con un descuento por pronto pago de S/&nbsp;2&nbsp;000. Se compró mercadería al contado por S/&nbsp;90&nbsp;000 con un descuento por pronto pago de S/&nbsp;1&nbsp;000. Se compraron acciones para especular por S/&nbsp;10&nbsp;000 y se vendieron todas en S/&nbsp;13&nbsp;000. Sueldos: S/&nbsp;4&nbsp;000 al mes, pagados. El equipo se deprecia 10&nbsp;% anual. La estimación de cobranza dudosa debe ser el 20&nbsp;% del saldo final de cuentas por cobrar. Inventario final S/&nbsp;50&nbsp;000. Impuesto a la renta 29.5&nbsp;%; reserva legal 10&nbsp;%. Elabore los cuatro estados.</p>
+    </div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Lo particular</p>
+      <ul>
+        <li>De 30 000 por cobrar, 5 000 eran dudosos (provisionados): se cobran 25 000 y los 5 000 siguen en cuentas por cobrar.</li>
+        <li>Anticipo: 15 000 de la venta no entran como efectivo; el pasivo «anticipos de clientes» queda en 0.</li>
+        <li>Estimación final: 20 % × (5 000 + 30 000) = 7 000; ya había 5 000, así que el gasto del semestre es 2 000.</li>
+        <li>Pronto pago: el concedido resta de las ventas brutas; el obtenido, en el costo de ventas.</li>
+      </ul>
+      <p class="paso">Paso 2 · ER</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Juguetes Lima S.A.C.<small>Estado de resultados · del 1 de enero al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas brutas</td><td class="n">200&nbsp;000</td></tr>
+<tr><td class="i1 c-ing">Descuentos por pronto pago concedidos</td><td class="n">(2&nbsp;000)</td></tr>
+<tr class="sub"><td>Ventas netas</td><td class="n">198&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Costo de ventas (40 000 + 90 000 − 1 000 − 50 000)</td><td class="n">(79&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">119&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Sueldos</td><td class="n">(24&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Depreciación del equipo (medio año)</td><td class="n">(3&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Incobrables (7 000 − 5 000)</td><td class="n">(2&nbsp;000)</td></tr>
+<tr><td class="i1 c-ing">Ganancia en venta de acciones</td><td class="n">3&nbsp;000</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">93&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (29.5 %)</td><td class="n">(27&nbsp;435)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">65&nbsp;565</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 3 · ECPN</p>
+      <p>Reserva legal: 10 % × 65 565 = 6 556.5 ≈ 6 557; 8 000 + 6 557 = 14 557 no pasa el tope (20 000).</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Juguetes Lima S.A.C.<small>Estado de cambios en el patrimonio neto · del 1 de enero al 30 de junio de 2026 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2026</td><td class="n">100&nbsp;000</td><td class="n">8&nbsp;000</td><td class="n">20&nbsp;000</td><td class="n">128&nbsp;000</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">65&nbsp;565</td><td class="n">65&nbsp;565</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">6&nbsp;557</td><td class="n">(6&nbsp;557)</td><td class="n">0</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">100&nbsp;000</td><td class="n">14&nbsp;557</td><td class="n">79&nbsp;008</td><td class="n">193&nbsp;565</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td class="n">193&nbsp;565</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 4 · EFE</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Juguetes Lima S.A.C.<small>Estado de flujo de efectivo · del 1 de enero al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobro de las cuentas por cobrar no provisionadas</td><td class="n">25&nbsp;000</td></tr>
+<tr><td class="i1">Cobro de ventas del semestre (200 000 − 15 000 − 30 000 − 2 000)</td><td class="n">153&nbsp;000</td></tr>
+<tr><td class="i1">Pago de la deuda con proveedores</td><td class="n">(20&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de compras (90 000 − 1 000 de pronto pago)</td><td class="n">(89&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos</td><td class="n">(24&nbsp;000)</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">45&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Actividades de inversión</td></tr>
+<tr><td class="i1">Compra de acciones para especular</td><td class="n">(10&nbsp;000)</td></tr>
+<tr><td class="i1">Venta de esas acciones</td><td class="n">13&nbsp;000</td></tr>
+<tr class="sub"><td>Inversión</td><td class="n">3&nbsp;000</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">48&nbsp;000</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">50&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">98&nbsp;000</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">98&nbsp;000</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 5 · ESF</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Juguetes Lima S.A.C.<small>Estado de situación financiera · al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">98&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales (5 000 dudosas + 30 000)</td><td class="n">35&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Estimación de cobranza dudosa</td><td class="n">(7&nbsp;000)</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">50&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Equipo</td><td class="n">60&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(15&nbsp;000)</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">221&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Pasivo</td></tr>
+<tr><td class="i1 c-pas">Impuesto a la renta por pagar</td><td class="n">27&nbsp;435</td></tr>
+<tr><td class="i1 c-pas">Anticipos de clientes (ya usados)</td><td class="n">0</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">27&nbsp;435</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">100&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">14&nbsp;557</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">79&nbsp;008</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">193&nbsp;565</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">221&nbsp;000</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;65&nbsp;565; patrimonio S/&nbsp;193&nbsp;565; efectivo final S/&nbsp;98&nbsp;000; total activo S/&nbsp;221&nbsp;000.</div>
+  </article>
+
+  <article class="ej ex" id="ex-int6-1">
+    <div class="ej-head"><span class="num">6.1</span><h3>Rueda Nueva: empresa nueva con anticipos y entregas a rendir</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-ajustes" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="int6">Parecido al ejercicio 6 ↑</button></span></div>
+    <div class="enun"><p>Rueda Nueva S.A.C. se constituye el 1 de julio de 2026 con S/&nbsp;500&nbsp;000 en efectivo y S/&nbsp;40&nbsp;000 en mercadería. De julio a diciembre: entrega S/&nbsp;20&nbsp;000 a un proveedor para una futura compra; compra mercadería por S/&nbsp;120&nbsp;000, usa todo el anticipo, paga S/&nbsp;80&nbsp;000 y queda debiendo el resto; vende S/&nbsp;300&nbsp;000 y quedan S/&nbsp;30&nbsp;000 por cobrar; clientes devuelven mercadería por S/&nbsp;5&nbsp;000 y se les devuelve el dinero; entrega S/&nbsp;6&nbsp;000 a un gerente para un viaje, quien sustenta S/&nbsp;5&nbsp;000 y devuelve S/&nbsp;1&nbsp;000; en diciembre un cliente paga S/&nbsp;15&nbsp;000 para una venta futura. Sueldos: S/&nbsp;4&nbsp;000 al mes; el de diciembre está pendiente. Inventario final S/&nbsp;45&nbsp;000. Impuesto a la renta 30&nbsp;%; reserva legal 10&nbsp;%; dividendos declarados: 20&nbsp;% de la utilidad neta, a pagar en 2027. Elabore los cuatro estados.</p></div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Clasificar lo nuevo</p>
+      <ul><li>El anticipo al proveedor es un <span class="c-act">activo</span> hasta que llega la mercadería; aquí se usa todo en la compra.</li><li>La entrega a rendir es un <span class="c-act">activo</span> hasta que el gerente rinde cuentas: 5 000 pasan a gasto de viáticos y 1 000 vuelven a caja.</li><li>El cobro para una venta futura es un <span class="c-pas">pasivo</span> (anticipo de clientes), no un ingreso.</li></ul>
+      <p class="paso">Paso 2 · ER</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Rueda Nueva S.A.C.<small>Estado de resultados · del 1 de julio al 31 de diciembre de 2026 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas</td><td class="n">300&nbsp;000</td></tr>
+<tr><td class="i1 c-ing">Devoluciones sobre ventas</td><td class="n">(5&nbsp;000)</td></tr>
+<tr class="sub"><td>Ventas netas</td><td class="n">295&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Costo de ventas (40 000 + 120 000 − 45 000)</td><td class="n">(115&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">180&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Sueldos (4 000 × 6)</td><td class="n">(24&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Viáticos sustentados</td><td class="n">(5&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">151&nbsp;000</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (30 %)</td><td class="n">(45&nbsp;300)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">105&nbsp;700</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 3 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Rueda Nueva S.A.C.<small>Estado de cambios en el patrimonio neto · del 1 de julio al 31 de diciembre de 2026 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Constitución (1 de julio)</td><td class="n">540&nbsp;000</td><td class="n">—</td><td class="n">—</td><td class="n">540&nbsp;000</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">105&nbsp;700</td><td class="n">105&nbsp;700</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">10&nbsp;570</td><td class="n">(10&nbsp;570)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados (20 %)</td><td class="n">—</td><td class="n">—</td><td class="n">(21&nbsp;140)</td><td class="n">(21&nbsp;140)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">540&nbsp;000</td><td class="n">10&nbsp;570</td><td class="n">73&nbsp;990</td><td class="n">624&nbsp;560</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td class="n">624&nbsp;560</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 4 · EFE</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Rueda Nueva S.A.C.<small>Estado de flujo de efectivo · del 1 de julio al 31 de diciembre de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobro de ventas (300 000 − 30 000)</td><td class="n">270&nbsp;000</td></tr>
+<tr><td class="i1">Devolución de dinero a clientes</td><td class="n">(5&nbsp;000)</td></tr>
+<tr><td class="i1">Anticipo recibido de un cliente</td><td class="n">15&nbsp;000</td></tr>
+<tr><td class="i1">Anticipo entregado al proveedor</td><td class="n">(20&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de compras</td><td class="n">(80&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos (julio a noviembre)</td><td class="n">(20&nbsp;000)</td></tr>
+<tr><td class="i1">Entrega a rendir al gerente</td><td class="n">(6&nbsp;000)</td></tr>
+<tr><td class="i1">Devolución del sobrante por el gerente</td><td class="n">1&nbsp;000</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">155&nbsp;000</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">155&nbsp;000</td></tr>
+<tr><td class="i1">Efectivo aportado al 1 de julio</td><td class="n">500&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">655&nbsp;000</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">655&nbsp;000</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 5 · ESF</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Rueda Nueva S.A.C.<small>Estado de situación financiera · al 31 de diciembre de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">655&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">30&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">45&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Anticipo a proveedores (ya usado)</td><td class="n">0</td></tr>
+<tr><td class="i1 c-act">Entregas a rendir cuenta (ya rendidas)</td><td class="n">0</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">730&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Pasivo</td></tr>
+<tr><td class="i1 c-pas">Impuesto a la renta por pagar</td><td class="n">45&nbsp;300</td></tr>
+<tr><td class="i1 c-pas">Cuentas por pagar comerciales</td><td class="n">20&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Sueldos por pagar (diciembre)</td><td class="n">4&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Dividendos por pagar</td><td class="n">21&nbsp;140</td></tr>
+<tr><td class="i1 c-pas">Anticipos de clientes</td><td class="n">15&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">105&nbsp;440</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">540&nbsp;000</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">10&nbsp;570</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">73&nbsp;990</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">624&nbsp;560</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">730&nbsp;000</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;105&nbsp;700; patrimonio S/&nbsp;624&nbsp;560; efectivo final S/&nbsp;655&nbsp;000; total activo S/&nbsp;730&nbsp;000.</div>
+  </article>
+
+  <article class="ej ex" id="ex-int7-1">
+    <div class="ej-head"><span class="num">7.1</span><h3>Jardín Sur: pronto pago, alquiler adelantado y préstamo mensual</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-int-ajustes t-er-ventas" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="int7">Parecido al ejercicio 7 ↑</button></span></div>
+    <div class="enun"><p>Jardín Sur S.A.C. tiene al 01/01/2026: efectivo S/&nbsp;40&nbsp;000, cuentas por cobrar S/&nbsp;20&nbsp;000, mercadería S/&nbsp;30&nbsp;000, cuentas por pagar S/&nbsp;15&nbsp;000, capital S/&nbsp;60&nbsp;000 y resultados acumulados S/&nbsp;15&nbsp;000. De enero a junio: en enero cobra todas las cuentas por cobrar con un descuento por pronto pago de S/&nbsp;1&nbsp;000; en febrero paga a los proveedores con un descuento por pronto pago de S/&nbsp;500; el 01/03 paga S/&nbsp;12&nbsp;000 por 2 años de alquiler; el 01/04 recibe un préstamo de S/&nbsp;36&nbsp;000 en 24 cuotas mensuales desde el 01/05, con interés de S/&nbsp;200 al mes que se paga con cada cuota; vende al contado S/&nbsp;150&nbsp;000 y compra al contado S/&nbsp;70&nbsp;000; paga sueldos por S/&nbsp;12&nbsp;000. Inventario final S/&nbsp;35&nbsp;000. Impuesto 29.5&nbsp;%; reserva legal 10&nbsp;%; se capitaliza el 20&nbsp;% de la utilidad neta y se reparte (y paga) el 10&nbsp;%. Elabore los cuatro estados (con enteros).</p></div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Cálculos</p>
+      <ul><li>Pronto pago concedido 1 000: resta de las ventas. Obtenido 500: resta del costo de ventas.</li><li>Alquiler: 12 000 ÷ 24 = 500 al mes; gasto de marzo a junio 2 000; quedan 6 000 (próximos 12 meses) y 4 000 (después).</li><li>Préstamo: cuota 36 000 ÷ 24 = 1 500; se pagaron las del 01/05 y 01/06 (3 000). Quedan 33 000: 12 cuotas (18 000) son corto plazo y 15 000 largo plazo.</li><li>Intereses: abril, mayo y junio = 600 de gasto; se pagaron dos con las cuotas (400) y queda 200 por pagar.</li></ul>
+      <p class="paso">Paso 2 · ER</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Jardín Sur S.A.C.<small>Estado de resultados · del 1 de enero al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas brutas</td><td class="n">150&nbsp;000</td></tr>
+<tr><td class="i1 c-ing">Descuento por pronto pago concedido</td><td class="n">(1&nbsp;000)</td></tr>
+<tr class="sub"><td>Ventas netas</td><td class="n">149&nbsp;000</td></tr>
+<tr class="grp"><td colspan="2">Costo de ventas</td></tr>
+<tr><td class="i1 c-ccv">Inventario inicial</td><td class="n">30&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Compras</td><td class="n">70&nbsp;000</td></tr>
+<tr><td class="i1 c-ccv">Descuento por pronto pago obtenido</td><td class="n">(500)</td></tr>
+<tr><td class="i1 c-ccv">Inventario final</td><td class="n">(35&nbsp;000)</td></tr>
+<tr class="sub"><td>Costo de ventas</td><td class="n">(64&nbsp;500)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">84&nbsp;500</td></tr>
+<tr><td class="i1 c-gas">Alquiler (marzo a junio)</td><td class="n">(2&nbsp;000)</td></tr>
+<tr><td class="i1 c-gas">Sueldos</td><td class="n">(12&nbsp;000)</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">70&nbsp;500</td></tr>
+<tr><td class="i1 c-gas">Gastos por intereses (abril a junio)</td><td class="n">(600)</td></tr>
+<tr class="sub"><td>Utilidad antes de impuesto a la renta</td><td class="n">69&nbsp;900</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (29.5 %)</td><td class="n">(20&nbsp;621)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">49&nbsp;279</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 3 · ECPN</p>
+      <p>Con la utilidad neta 49&nbsp;279: reserva legal 4&nbsp;928, capitalización 9&nbsp;856 y dividendos 4&nbsp;928. Tope: 20 % × 69&nbsp;856 = 13&nbsp;971; 4&nbsp;928 no lo pasa.</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="pnf=pnesf"><caption>Jardín Sur S.A.C.<small>Estado de cambios en el patrimonio neto · del 1 de enero al 30 de junio de 2026 · en soles</small></caption><thead><tr><th>Concepto</th><th class="n c-pn">Capital social</th><th class="n c-pn">Reserva legal</th><th class="n c-pn">Resultados acumulados</th><th class="n">Total</th></tr></thead><tbody><tr><td>Saldos al 1 de enero de 2026</td><td class="n">60&nbsp;000</td><td class="n">—</td><td class="n">15&nbsp;000</td><td class="n">75&nbsp;000</td></tr>
+<tr><td>Utilidad neta</td><td class="n">—</td><td class="n">—</td><td class="n">49&nbsp;279</td><td class="n">49&nbsp;279</td></tr>
+<tr><td>Reserva legal (10 %)</td><td class="n">—</td><td class="n">4&nbsp;928</td><td class="n">(4&nbsp;928)</td><td class="n">0</td></tr>
+<tr><td>Capitalización (20 %)</td><td class="n">9&nbsp;856</td><td class="n">—</td><td class="n">(9&nbsp;856)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados y pagados (10 %)</td><td class="n">—</td><td class="n">—</td><td class="n">(4&nbsp;928)</td><td class="n">(4&nbsp;928)</td></tr>
+<tr class="tot" data-k="pnf"><td>Saldos finales</td><td class="n">69&nbsp;856</td><td class="n">4&nbsp;928</td><td class="n">44&nbsp;567</td><td class="n">119&nbsp;351</td></tr>
+<tr class="hl" data-k="pnesf"><td>Patrimonio según el ESF</td><td></td><td></td><td></td><td class="n">119&nbsp;351</td></tr></tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 4 · EFE</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="eff=efesf">
+<caption>Jardín Sur S.A.C.<small>Estado de flujo de efectivo · del 1 de enero al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Actividades de operación</td></tr>
+<tr><td class="i1">Cobro de cuentas por cobrar de 2025 (20 000 − 1 000)</td><td class="n">19&nbsp;000</td></tr>
+<tr><td class="i1">Cobro de ventas al contado</td><td class="n">150&nbsp;000</td></tr>
+<tr><td class="i1">Pago a proveedores de 2025 (15 000 − 500)</td><td class="n">(14&nbsp;500)</td></tr>
+<tr><td class="i1">Pago de compras al contado</td><td class="n">(70&nbsp;000)</td></tr>
+<tr><td class="i1">Pago del alquiler por adelantado (2 años)</td><td class="n">(12&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de sueldos</td><td class="n">(12&nbsp;000)</td></tr>
+<tr class="sub"><td>Operación</td><td class="n">60&nbsp;500</td></tr>
+<tr class="grp"><td colspan="2">Actividades de financiamiento</td></tr>
+<tr><td class="i1">Préstamo recibido</td><td class="n">36&nbsp;000</td></tr>
+<tr><td class="i1">Pago de 2 cuotas (mayo y junio)</td><td class="n">(3&nbsp;000)</td></tr>
+<tr><td class="i1">Pago de intereses (abril y mayo)</td><td class="n">(400)</td></tr>
+<tr><td class="i1">Pago de dividendos</td><td class="n">(4&nbsp;928)</td></tr>
+<tr class="sub"><td>Financiamiento</td><td class="n">27&nbsp;672</td></tr>
+<tr class="sub"><td>Aumento neto del efectivo</td><td class="n">88&nbsp;172</td></tr>
+<tr><td class="i1">Saldo inicial</td><td class="n">40&nbsp;000</td></tr>
+<tr class="tot" data-k="eff"><td>Saldo final</td><td class="n">128&nbsp;172</td></tr>
+<tr class="hl" data-k="efesf"><td>Efectivo según el ESF</td><td class="n">128&nbsp;172</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 5 · ESF</p>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Jardín Sur S.A.C.<small>Estado de situación financiera · al 30 de junio de 2026 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">128&nbsp;172</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">35&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Alquiler pagado por adelantado (corto plazo)</td><td class="n">6&nbsp;000</td></tr>
+<tr><td class="i1 c-act">Alquiler pagado por adelantado (largo plazo)</td><td class="n">4&nbsp;000</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">173&nbsp;172</td></tr>
+<tr class="grp"><td colspan="2">Pasivo</td></tr>
+<tr><td class="i1 c-pas">Impuesto a la renta por pagar</td><td class="n">20&nbsp;621</td></tr>
+<tr><td class="i1 c-pas">Intereses por pagar</td><td class="n">200</td></tr>
+<tr><td class="i1 c-pas">Préstamo bancario (corto plazo: 12 cuotas)</td><td class="n">18&nbsp;000</td></tr>
+<tr><td class="i1 c-pas">Préstamo bancario (largo plazo)</td><td class="n">15&nbsp;000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">53&nbsp;821</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">69&nbsp;856</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">4&nbsp;928</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">44&nbsp;567</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">119&nbsp;351</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">173&nbsp;172</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;49&nbsp;279; patrimonio S/&nbsp;119&nbsp;351; efectivo final S/&nbsp;128&nbsp;172; total activo S/&nbsp;173&nbsp;172.</div>
+  </article>
+</div>

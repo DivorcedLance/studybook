@@ -1,0 +1,332 @@
+<div class="panel" id="pn-patrimonio-ejemplos" role="tabpanel" hidden>
+  <div class="legend" aria-label="Colores"><span><i class="dot" style="background:var(--blue)"></i>activo</span><span><i class="dot" style="background:var(--orange)"></i>pasivo</span><span><i class="dot" style="background:var(--purple)"></i>patrimonio</span><span><i class="dot" style="background:var(--green)"></i>ingresos</span><span><i class="dot" style="background:var(--magenta)"></i>gastos</span><span><i class="dot" style="background:var(--amber)"></i>costo de ventas</span><span class="note">En «Leer el enunciado», cada color une una frase con el elemento que afecta. En el ECPN, cada columna es una cuenta del patrimonio.</span></div>
+  <p class="dif-leg"><span class="dif-leg-t">Dificultad:</span><span class="it"><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span> un solo procedimiento, directo</span><span class="it"><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span> varios pasos o hay que plantear</span><span class="it"><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span> caso con varios estados o con trampas</span></p>
+  <div class="box"><h3>Ejemplos de práctica</h3><p>Primero están los ejemplos de la teoría (uno por cada caja). Después hay dos ejemplos por cada ejercicio (2.1 y 2.2 se parecen al ejercicio 2), con cifras nuevas que cuadran.</p></div>
+  <div class="jump" aria-label="Ir a los ejemplos"><button data-go="grp-patrimonio-teo">Teoría</button><button data-go="ex-pn1-1">1</button><button data-go="ex-pn2-1">2</button></div>
+
+  <h2 class="ex-group" id="grp-patrimonio-teo">Ejemplos de la teoría</h2>
+  <article class="ej ex ex-teo" id="ex-t-pn-elementos">
+    <div class="ej-head"><span class="num">T1</span><h3>Patrimonio como diferencia</h3><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-elementos" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-pn-elementos">Ver la teoría ↑</button></span></div>
+    <div class="enun">Al 31 de diciembre, Comercial Sol S.A.C. tiene activos por S/&nbsp;480&nbsp;000 y pasivos por S/&nbsp;175&nbsp;000 (entre ellos, dividendos por pagar por S/&nbsp;15&nbsp;000). Su patrimonio está formado por capital social S/&nbsp;220&nbsp;000, reserva legal S/&nbsp;18&nbsp;000, excedente de revaluación S/&nbsp;12&nbsp;000 y resultados acumulados. ¿Cuánto suman los resultados acumulados?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Patrimonio total</p>
+      <div class="math">\[\mo{\text{PN}}=\az{480\,000}-\na{175\,000}=305\,000\]</div>
+      <p>Los dividendos por pagar ya están dentro de los S/&nbsp;175&nbsp;000 de pasivo: son una deuda con los accionistas, no patrimonio. No se vuelven a restar.</p>
+      <p class="paso">Paso 2 · Despejar resultados acumulados</p>
+      <div class="math">\[\text{RA}=305\,000-220\,000-18\,000-12\,000=\am{55\,000}\]</div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Resultados acumulados: S/&nbsp;55&nbsp;000 (patrimonio total S/&nbsp;305&nbsp;000).</div>
+  </article>
+
+  <article class="ej ex ex-teo" id="ex-t-pn-reservas">
+    <div class="ej-head"><span class="num">T2</span><h3>Reserva legal: cuatro casos</h3><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-reservas" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-pn-reservas">Ver la teoría ↑</button></span></div>
+    <div class="enun">Una empresa tiene capital social de S/&nbsp;300&nbsp;000 al cierre del año y una utilidad neta de S/&nbsp;80&nbsp;000. Calcule la reserva legal del año si la reserva legal que ya tenía era: A) S/&nbsp;40&nbsp;000; B) S/&nbsp;55&nbsp;000; C) S/&nbsp;60&nbsp;000. D) ¿Y si en lugar de utilidad hubiera una pérdida de S/&nbsp;20&nbsp;000?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · El 10 % y el tope</p>
+      <div class="math">\[10\%\times\ve{80\,000}=8\,000\qquad\text{tope}=20\%\times\mo{300\,000}=60\,000\]</div>
+      <p class="paso">Paso 2 · Espacio que queda y reserva de cada caso</p>
+      <div class="ctab-wrap"><table class="ctab sticky">
+<thead><tr><th>Caso</th><th class="n">Reserva inicial</th><th class="n">Espacio hasta 60 000</th><th class="n">10 % de la UN</th><th class="n">Reserva del año</th><th class="n">Reserva final</th></tr></thead>
+<tbody>
+<tr><td>A</td><td class="n">40 000</td><td class="n">20 000</td><td class="n">8 000</td><td class="n">8 000</td><td class="n">48 000</td></tr>
+<tr><td>B</td><td class="n">55 000</td><td class="n">5 000</td><td class="n">8 000</td><td class="n">5 000</td><td class="n">60 000</td></tr>
+<tr><td>C</td><td class="n">60 000</td><td class="n">0</td><td class="n">8 000</td><td class="n">0</td><td class="n">60 000</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p>En A entra el 10 % completo. En B solo caben S/&nbsp;5&nbsp;000 y la reserva queda justo en el tope. En C ya está llena: no se reserva nada.</p>
+      <p class="paso">Paso 3 · Caso D</p>
+      <p>Con pérdida no hay utilidad que separar: la reserva legal del año es <b>cero</b>. La pérdida baja resultados acumulados.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>A) S/&nbsp;8&nbsp;000; B) S/&nbsp;5&nbsp;000; C) S/&nbsp;0; D) S/&nbsp;0.</div>
+  </article>
+
+  <article class="ej ex ex-teo" id="ex-t-pn-dividendos">
+    <div class="ej-head"><span class="num">T3</span><h3>Declarar, pagar y repartir en acciones</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-dividendos" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-pn-dividendos">Ver la teoría ↑</button></span></div>
+    <div class="enun">El 15 de marzo la junta de accionistas de Plásticos Ica S.A.C. declara dividendos en efectivo por S/&nbsp;40&nbsp;000. El 30 de abril paga el 60&nbsp;% y el resto lo pagará el año siguiente. En diciembre entrega además dividendos en acciones por S/&nbsp;10&nbsp;000. Registre los asientos y diga qué se ve en cada estado.</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Asientos</p>
+      <div class="ctab-wrap"><table class="ctab asiento sticky">
+<thead><tr><th>N.º</th><th>Cuenta</th><th>Elemento</th><th class="n">Debe</th><th class="n">Haber</th></tr></thead>
+<tbody>
+<tr><td class="num-a">1</td><td>Resultados acumulados</td><td><span class="el pn">Pn</span></td><td class="d">40 000</td><td class="h"></td></tr>
+<tr><td></td><td class="hc">Dividendos por pagar</td><td><span class="el pas">Pas</span></td><td class="d"></td><td class="h">40 000</td></tr>
+<tr class="glosa"><td></td><td colspan="4">Por la declaración de dividendos en efectivo (15/03).</td></tr>
+<tr><td class="num-a">2</td><td>Dividendos por pagar</td><td><span class="el pas">Pas</span></td><td class="d">24 000</td><td class="h"></td></tr>
+<tr><td></td><td class="hc">Efectivo y equivalentes de efectivo</td><td><span class="el act">Act</span></td><td class="d"></td><td class="h">24 000</td></tr>
+<tr class="glosa"><td></td><td colspan="4">Por el pago del 60 % de los dividendos (30/04).</td></tr>
+<tr><td class="num-a">3</td><td>Resultados acumulados</td><td><span class="el pn">Pn</span></td><td class="d">10 000</td><td class="h"></td></tr>
+<tr><td></td><td class="hc">Capital social</td><td><span class="el pn">Pn</span></td><td class="d"></td><td class="h">10 000</td></tr>
+<tr class="glosa"><td></td><td colspan="4">Por la entrega de dividendos en acciones (diciembre).</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 2 · Efecto en cada estado</p>
+      <div class="ctab-wrap"><table class="ctab">
+<thead><tr><th>Estado</th><th class="n">Qué se ve</th></tr></thead>
+<tbody>
+<tr><td>ECPN</td><td>Dividendos en efectivo: (40&nbsp;000) en resultados acumulados. Dividendos en acciones: +10&nbsp;000 capital y (10&nbsp;000) resultados acumulados.</td></tr>
+<tr><td>EFE</td><td>Pago de dividendos: (24&nbsp;000) en actividades de financiamiento.</td></tr>
+<tr><td>ESF</td><td>Dividendos por pagar: 16&nbsp;000 en el pasivo corriente.</td></tr>
+</tbody></table></div>
+      <p>El patrimonio bajó S/&nbsp;40&nbsp;000 el día de la declaración, no el día del pago. Los dividendos en acciones no movieron el total.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Patrimonio −S/&nbsp;40&nbsp;000; efectivo −S/&nbsp;24&nbsp;000 (financiamiento); dividendos por pagar S/&nbsp;16&nbsp;000; capital +S/&nbsp;10&nbsp;000 por los dividendos en acciones.</div>
+  </article>
+
+  <article class="ej ex ex-teo" id="ex-t-pn-aportes">
+    <div class="ej-head"><span class="num">T4</span><h3>Aporte en bienes, en efectivo y capitalización</h3><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-aportes" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-pn-aportes">Ver la teoría ↑</button></span></div>
+    <div class="enun">Los socios de Distribuidora Tacna S.A.C. aportan un local valorizado en S/&nbsp;150&nbsp;000 y S/&nbsp;50&nbsp;000 en efectivo. Además, la junta capitaliza utilidades por S/&nbsp;30&nbsp;000. ¿Cuánto sube el capital social, cuánto sube el patrimonio y cuánto aparece en el estado de flujo de efectivo?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Asientos</p>
+      <div class="ctab-wrap"><table class="ctab asiento sticky">
+<thead><tr><th>N.º</th><th>Cuenta</th><th>Elemento</th><th class="n">Debe</th><th class="n">Haber</th></tr></thead>
+<tbody>
+<tr><td class="num-a">1</td><td>Inmuebles (local)</td><td><span class="el act">Act</span></td><td class="d">150 000</td><td class="h"></td></tr>
+<tr><td></td><td>Efectivo y equivalentes de efectivo</td><td><span class="el act">Act</span></td><td class="d">50 000</td><td class="h"></td></tr>
+<tr><td></td><td class="hc">Capital social</td><td><span class="el pn">Pn</span></td><td class="d"></td><td class="h">200 000</td></tr>
+<tr class="glosa"><td></td><td colspan="4">Por el aporte de los socios en un inmueble y en efectivo.</td></tr>
+<tr><td class="num-a">2</td><td>Resultados acumulados</td><td><span class="el pn">Pn</span></td><td class="d">30 000</td><td class="h"></td></tr>
+<tr><td></td><td class="hc">Capital social</td><td><span class="el pn">Pn</span></td><td class="d"></td><td class="h">30 000</td></tr>
+<tr class="glosa"><td></td><td colspan="4">Por la capitalización de utilidades.</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 2 · Efectos</p>
+      <div class="math">\[\Delta\,\text{capital}=150\,000+50\,000+30\,000=230\,000\qquad\Delta\,\mo{\text{PN}}=150\,000+50\,000=200\,000\]</div>
+      <p>La capitalización solo cambia el nombre de S/&nbsp;30&nbsp;000 que ya eran de los dueños. En el EFE aparece únicamente el aporte en efectivo, S/&nbsp;50&nbsp;000, en financiamiento: el local no es dinero.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Capital +S/&nbsp;230&nbsp;000; patrimonio +S/&nbsp;200&nbsp;000; EFE: S/&nbsp;50&nbsp;000 en financiamiento.</div>
+  </article>
+
+  <article class="ej ex ex-teo" id="ex-t-pn-ecpn">
+    <div class="ej-head"><span class="num">T5</span><h3>Un ECPN completo paso a paso</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-ecpn" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="t-pn-ecpn">Ver la teoría ↑</button></span></div>
+    <div class="enun">Andes S.A.C. tenía al 1 de enero de 2025: capital social S/&nbsp;400&nbsp;000, reserva legal S/&nbsp;30&nbsp;000 y resultados acumulados S/&nbsp;120&nbsp;000. En 2025: utilidad neta S/&nbsp;90&nbsp;000; aporte en efectivo S/&nbsp;60&nbsp;000; capitalización de utilidades S/&nbsp;40&nbsp;000; dividendos declarados S/&nbsp;25&nbsp;000; reserva legal 10&nbsp;% con tope de 20&nbsp;% del capital. Elabore el ECPN.</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Reserva legal</p>
+      <div class="math">\[\text{capital al cierre}=400\,000+60\,000+40\,000=500\,000\qquad\text{tope}=100\,000\qquad\text{espacio}=70\,000\]</div>
+      <div class="math">\[10\%\times90\,000=9\,000\;\le\;70\,000\;\Rightarrow\;\am{9\,000}\]</div>
+      <p class="paso">Paso 2 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="fin=chk">
+<caption>Andes S.A.C.<small>Estado de cambios en el patrimonio neto · del 01 de enero al 31 de diciembre de 2025 · en soles</small></caption>
+<thead><tr><th>Concepto</th><th class="n">Capital social</th><th class="n">Reserva legal</th><th class="n">Resultados acumulados</th><th class="n">Total</th></tr></thead>
+<tbody>
+<tr class="sub"><td>Saldo inicial</td><td class="n">400 000</td><td class="n">30 000</td><td class="n">120 000</td><td class="n">550 000</td></tr>
+<tr><td>Utilidad neta del ejercicio</td><td class="n"></td><td class="n"></td><td class="n">90 000</td><td class="n">90 000</td></tr>
+<tr><td>Aporte de capital en efectivo</td><td class="n">60 000</td><td class="n"></td><td class="n"></td><td class="n">60 000</td></tr>
+<tr><td>Capitalización de utilidades</td><td class="n">40 000</td><td class="n"></td><td class="n">(40 000)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n"></td><td class="n"></td><td class="n">(25 000)</td><td class="n">(25 000)</td></tr>
+<tr><td>Reserva legal del periodo</td><td class="n"></td><td class="n">9 000</td><td class="n">(9 000)</td><td class="n">0</td></tr>
+<tr class="tot" data-k="fin"><td>Saldo final</td><td class="n">500 000</td><td class="n">39 000</td><td class="n">136 000</td><td class="n">675 000</td></tr>
+<tr class="hl" data-k="chk"><td>Comprobación: inicial + UN + aporte − dividendos</td><td></td><td></td><td></td><td class="n">675 000</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Saldos finales: capital S/&nbsp;500&nbsp;000; reserva legal S/&nbsp;39&nbsp;000; resultados acumulados S/&nbsp;136&nbsp;000; total S/&nbsp;675&nbsp;000.</div>
+  </article>
+
+  <h2 class="ex-group" id="grp-patrimonio-e1">Parecidos al ejercicio 1</h2>
+  <article class="ej ex" id="ex-pn1-1">
+    <div class="ej-head"><span class="num">1.1</span><h3>Aumento de capital y reserva voluntaria</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-ecpn t-pn-reservas" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn1">Parecido al ejercicio 1 ↑</button></span></div>
+    <div class="enun">Textiles Paracas S.A.C. empieza 2025 con capital social S/&nbsp;180&nbsp;000, reserva legal S/&nbsp;30&nbsp;000 y resultados acumulados S/&nbsp;95&nbsp;000. En 2025 los socios aumentan el capital con S/&nbsp;120&nbsp;000 en efectivo; la utilidad neta es S/&nbsp;38&nbsp;000; la junta crea una reserva voluntaria de S/&nbsp;10&nbsp;000 y declara dividendos por S/&nbsp;25&nbsp;000 que se pagarán en 2026. Elabore el ECPN.</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Reserva legal (aunque no la mencionen)</p>
+      <div class="math">\[10\%\times38\,000=3\,800\qquad\text{tope}=20\%\times300\,000=60\,000\qquad\text{espacio}=30\,000\;\Rightarrow\;\am{3\,800}\]</div>
+      <p class="paso">Paso 2 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="fin=chk">
+<caption>Textiles Paracas S.A.C.<small>Estado de cambios en el patrimonio neto · del 01 de enero al 31 de diciembre de 2025 · en soles</small></caption>
+<thead><tr><th>Concepto</th><th class="n">Capital social</th><th class="n">Reserva legal</th><th class="n">Reserva facultativa</th><th class="n">Resultados acumulados</th><th class="n">Total</th></tr></thead>
+<tbody>
+<tr class="sub"><td>Saldo inicial</td><td class="n">180 000</td><td class="n">30 000</td><td class="n">—</td><td class="n">95 000</td><td class="n">305 000</td></tr>
+<tr><td>Aumento de capital en efectivo</td><td class="n">120 000</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n">120 000</td></tr>
+<tr><td>Resultado del ejercicio</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n">38 000</td><td class="n">38 000</td></tr>
+<tr><td>Reserva facultativa</td><td class="n"></td><td class="n"></td><td class="n">10 000</td><td class="n">(10 000)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n">(25 000)</td><td class="n">(25 000)</td></tr>
+<tr><td>Reserva legal del periodo</td><td class="n"></td><td class="n">3 800</td><td class="n"></td><td class="n">(3 800)</td><td class="n">0</td></tr>
+<tr class="tot" data-k="fin"><td>Saldo final</td><td class="n">300 000</td><td class="n">33 800</td><td class="n">10 000</td><td class="n">94 200</td><td class="n">438 000</td></tr>
+<tr class="hl" data-k="chk"><td>Comprobación: inicial + aporte + utilidad − dividendos</td><td></td><td></td><td></td><td></td><td class="n">438 000</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Capital S/&nbsp;300&nbsp;000; reserva legal S/&nbsp;33&nbsp;800; reserva facultativa S/&nbsp;10&nbsp;000; resultados acumulados S/&nbsp;94&nbsp;200; total S/&nbsp;438&nbsp;000.</div>
+  </article>
+
+  <article class="ej ex" id="ex-pn1-2">
+    <div class="ej-head"><span class="num">1.2</span><h3>Dividendos en acciones y reserva estatutaria con tope</h3><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-dividendos t-pn-reservas t-pn-ecpn" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn1">Parecido al ejercicio 1 ↑</button></span></div>
+    <div class="enun">Ferretería Lince S.A.C. tiene al inicio de 2025: capital social S/&nbsp;200&nbsp;000, reserva legal S/&nbsp;42&nbsp;000 y resultados acumulados S/&nbsp;140&nbsp;000. En 2025 la utilidad neta es S/&nbsp;70&nbsp;000. La junta acuerda dividendos en efectivo por S/&nbsp;20&nbsp;000 y dividendos en acciones por S/&nbsp;30&nbsp;000. Los estatutos piden una reserva del 5&nbsp;% de la utilidad neta. Reserva legal 10&nbsp;% con tope de 20&nbsp;% del capital. Elabore el ECPN.</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Capital al cierre y reserva legal</p>
+      <div class="math">\[\text{capital al cierre}=200\,000+30\,000=230\,000\qquad\text{tope}=46\,000\qquad\text{espacio}=46\,000-42\,000=4\,000\]</div>
+      <div class="math">\[10\%\times70\,000=7\,000>4\,000\;\Rightarrow\;\am{4\,000}\]</div>
+      <p>Los dividendos en acciones suben el capital, y con él el tope. Aun así, solo caben S/&nbsp;4&nbsp;000. La reserva estatutaria (5&nbsp;% de 70&nbsp;000 = 3&nbsp;500) no tiene tope.</p>
+      <p class="paso">Paso 2 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="fin=chk">
+<caption>Ferretería Lince S.A.C.<small>Estado de cambios en el patrimonio neto · del 01 de enero al 31 de diciembre de 2025 · en soles</small></caption>
+<thead><tr><th>Concepto</th><th class="n">Capital social</th><th class="n">Reserva legal</th><th class="n">Reserva estatutaria</th><th class="n">Resultados acumulados</th><th class="n">Total</th></tr></thead>
+<tbody>
+<tr class="sub"><td>Saldo inicial</td><td class="n">200 000</td><td class="n">42 000</td><td class="n">—</td><td class="n">140 000</td><td class="n">382 000</td></tr>
+<tr><td>Utilidad neta del ejercicio</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n">70 000</td><td class="n">70 000</td></tr>
+<tr><td>Dividendos en acciones</td><td class="n">30 000</td><td class="n"></td><td class="n"></td><td class="n">(30 000)</td><td class="n">0</td></tr>
+<tr><td>Dividendos en efectivo declarados</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n">(20 000)</td><td class="n">(20 000)</td></tr>
+<tr><td>Reserva estatutaria (5 % de la UN)</td><td class="n"></td><td class="n"></td><td class="n">3 500</td><td class="n">(3 500)</td><td class="n">0</td></tr>
+<tr><td>Reserva legal del periodo</td><td class="n"></td><td class="n">4 000</td><td class="n"></td><td class="n">(4 000)</td><td class="n">0</td></tr>
+<tr class="tot" data-k="fin"><td>Saldo final</td><td class="n">230 000</td><td class="n">46 000</td><td class="n">3 500</td><td class="n">152 500</td><td class="n">432 000</td></tr>
+<tr class="hl" data-k="chk"><td>Comprobación: inicial + UN − dividendos en efectivo</td><td></td><td></td><td></td><td></td><td class="n">432 000</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Capital S/&nbsp;230&nbsp;000; reserva legal S/&nbsp;46&nbsp;000; reserva estatutaria S/&nbsp;3&nbsp;500; resultados acumulados S/&nbsp;152&nbsp;500; total S/&nbsp;432&nbsp;000.</div>
+  </article>
+
+  <h2 class="ex-group" id="grp-patrimonio-e2">Parecidos al ejercicio 2</h2>
+  <article class="ej ex" id="ex-pn2-1">
+    <div class="ej-head"><span class="num">2.1</span><h3>Los tres estados de una tienda de celulares</h3><span class="dif d3" title="Dificultad: avanzado" aria-label="Dificultad: avanzado"><i></i><i></i><i></i>Avanzado</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-reservas t-pn-aportes t-pn-ecpn" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn2">Parecido al ejercicio 2 ↑</button></span></div>
+    <div class="enun">Celulares Norte S.A.C. empieza 2025 con: efectivo S/&nbsp;80&nbsp;000, cuentas por cobrar S/&nbsp;6&nbsp;000, mercadería S/&nbsp;20&nbsp;000, equipos S/&nbsp;40&nbsp;000, depreciación acumulada S/&nbsp;(4&nbsp;000); capital social S/&nbsp;120&nbsp;000, reserva legal S/&nbsp;2&nbsp;000 y resultados acumulados S/&nbsp;20&nbsp;000. En 2025: <ul><li>Ventas S/&nbsp;300&nbsp;000; quedó pendiente de cobro S/&nbsp;10&nbsp;000 de estas ventas. Devoluciones sobre ventas S/&nbsp;5&nbsp;000, devueltas en efectivo.</li><li>Compras de mercadería S/&nbsp;120&nbsp;000; quedó pendiente de pago S/&nbsp;15&nbsp;000. Fletes sobre compras pagados S/&nbsp;4&nbsp;000.</li><li>Depreciación 10&nbsp;% anual de los equipos. Robo de mercadería por S/&nbsp;2&nbsp;000. Sueldos S/&nbsp;60&nbsp;000, de los que S/&nbsp;3&nbsp;000 quedan por pagar. Inventario final S/&nbsp;30&nbsp;000.</li><li>Impuesto a la renta 29.5&nbsp;% (se paga el año siguiente). Reserva legal 10&nbsp;% con tope de 20&nbsp;% del capital. Se capitaliza el 20&nbsp;% de la utilidad neta y se declaran dividendos por S/&nbsp;10&nbsp;000 que se pagarán en 2026.</li></ul>Elabore el estado de resultados, el ECPN y el ESF.</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Costo de ventas</p>
+      <div class="math">\[\text{CV}=20\,000+(120\,000+4\,000)-30\,000-2\,000=112\,000\]</div>
+      <p class="paso">Paso 2 · Estado de resultados</p>
+      <div class="ctab-wrap"><table class="ctab eeff">
+<caption>Celulares Norte S.A.C.<small>Estado de resultados del 01 de enero al 31 de diciembre de 2025 · en soles</small></caption>
+<tbody>
+<tr><td class="i1 c-ing">Ventas brutas</td><td class="n">300 000</td></tr>
+<tr><td class="i1 c-ing">Devoluciones sobre ventas</td><td class="n">(5 000)</td></tr>
+<tr class="sub"><td>Ventas netas</td><td class="n">295 000</td></tr>
+<tr><td class="i1 c-ccv">Costo de ventas</td><td class="n">(112 000)</td></tr>
+<tr class="sub"><td>Utilidad bruta</td><td class="n">183 000</td></tr>
+<tr class="grp"><td colspan="2">Partidas operativas</td></tr>
+<tr><td class="i1 c-gas">Gasto por sueldos</td><td class="n">(60 000)</td></tr>
+<tr><td class="i1 c-gas">Gasto por depreciación</td><td class="n">(4 000)</td></tr>
+<tr><td class="i1 c-gas">Pérdida por robo de mercadería</td><td class="n">(2 000)</td></tr>
+<tr class="sub"><td>Utilidad operativa</td><td class="n">117 000</td></tr>
+<tr class="sub"><td>Utilidad antes de impuesto a la renta</td><td class="n">117 000</td></tr>
+<tr><td class="i1 c-gas">Impuesto a la renta (29.5 %)</td><td class="n">(34 515)</td></tr>
+<tr class="tot"><td>Utilidad neta</td><td class="n">82 485</td></tr>
+</tbody></table></div>
+      <p class="paso">Paso 3 · Capitalización y reserva legal</p>
+      <div class="math">\[\text{capitalización}=20\%\times82\,485=16\,497\qquad\text{capital al cierre}=136\,497\]</div>
+      <div class="math">\[\text{tope}=20\%\times136\,497=27\,299.40\qquad\text{espacio}=25\,299.40\qquad10\%\times82\,485=\am{8\,248.50}\]</div>
+      <p class="paso">Paso 4 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="fin=chk">
+<caption>Celulares Norte S.A.C.<small>Estado de cambios en el patrimonio neto · del 01 de enero al 31 de diciembre de 2025 · en soles</small></caption>
+<thead><tr><th>Concepto</th><th class="n">Capital social</th><th class="n">Reserva legal</th><th class="n">Resultados acumulados</th><th class="n">Total</th></tr></thead>
+<tbody>
+<tr class="sub"><td>Saldo inicial</td><td class="n">120 000</td><td class="n">2 000</td><td class="n">20 000</td><td class="n">142 000</td></tr>
+<tr><td>Utilidad neta del ejercicio</td><td class="n"></td><td class="n"></td><td class="n">82 485</td><td class="n">82 485</td></tr>
+<tr><td>Capitalización de utilidades (20 %)</td><td class="n">16 497</td><td class="n"></td><td class="n">(16 497)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n"></td><td class="n"></td><td class="n">(10 000)</td><td class="n">(10 000)</td></tr>
+<tr><td>Reserva legal del periodo</td><td class="n"></td><td class="n">8 248.50</td><td class="n">(8 248.50)</td><td class="n">0</td></tr>
+<tr class="tot" data-k="fin"><td>Saldo final</td><td class="n">136 497</td><td class="n">10 248.50</td><td class="n">67 739.50</td><td class="n">214 485</td></tr>
+<tr class="hl" data-k="chk"><td>Patrimonio neto según el ESF (activo − pasivo)</td><td></td><td></td><td></td><td class="n">214 485</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+      <p class="paso">Paso 5 · Efectivo y ESF</p>
+      <div class="math">\[\text{Efectivo}=80\,000+290\,000-5\,000-105\,000-4\,000-57\,000=199\,000\]</div>
+      <div class="ctab-wrap"><table class="ctab eeff" data-check="ta=tpp">
+<caption>Celulares Norte S.A.C.<small>Estado de situación financiera al 31 de diciembre de 2025 · en soles</small></caption>
+<tbody>
+<tr class="grp"><td colspan="2">Activo corriente</td></tr>
+<tr><td class="i1 c-act">Efectivo</td><td class="n">199 000</td></tr>
+<tr><td class="i1 c-act">Cuentas por cobrar comerciales</td><td class="n">16 000</td></tr>
+<tr><td class="i1 c-act">Mercadería</td><td class="n">30 000</td></tr>
+<tr class="grp"><td colspan="2">Activo no corriente</td></tr>
+<tr><td class="i1 c-act">Equipos</td><td class="n">40 000</td></tr>
+<tr><td class="i1 c-act">Depreciación acumulada</td><td class="n">(8 000)</td></tr>
+<tr class="tot" data-k="ta"><td>Total activo</td><td class="n">277 000</td></tr>
+<tr class="grp"><td colspan="2">Pasivo corriente</td></tr>
+<tr><td class="i1 c-pas">Tributos por pagar</td><td class="n">34 515</td></tr>
+<tr><td class="i1 c-pas">Cuentas por pagar comerciales</td><td class="n">15 000</td></tr>
+<tr><td class="i1 c-pas">Sueldos por pagar</td><td class="n">3 000</td></tr>
+<tr><td class="i1 c-pas">Dividendos por pagar</td><td class="n">10 000</td></tr>
+<tr class="sub"><td>Total pasivo</td><td class="n">62 515</td></tr>
+<tr class="grp"><td colspan="2">Patrimonio neto</td></tr>
+<tr><td class="i1 c-pn">Capital social</td><td class="n">136 497</td></tr>
+<tr><td class="i1 c-pn">Reserva legal</td><td class="n">10 248.50</td></tr>
+<tr><td class="i1 c-pn">Resultados acumulados</td><td class="n">67 739.50</td></tr>
+<tr class="sub"><td>Total patrimonio</td><td class="n">214 485</td></tr>
+<tr class="tot" data-k="tpp"><td>Total pasivo y patrimonio</td><td class="n">277 000</td></tr>
+</tbody></table></div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;82&nbsp;485; reserva legal del año S/&nbsp;8&nbsp;248.50; patrimonio S/&nbsp;214&nbsp;485; total activo = total pasivo y patrimonio = S/&nbsp;277&nbsp;000.</div>
+  </article>
+
+  <article class="ej ex" id="ex-pn2-2">
+    <div class="ej-head"><span class="num">2.2</span><h3>Cuando la capitalización cambia el tope</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-reservas t-pn-aportes" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn2">Parecido al ejercicio 2 ↑</button></span></div>
+    <div class="enun">Inversiones Chimbote S.A.C. tiene al inicio del año capital S/&nbsp;250&nbsp;000, reserva legal S/&nbsp;45&nbsp;000 y resultados acumulados S/&nbsp;80&nbsp;000. La utilidad neta del año es S/&nbsp;200&nbsp;000; se capitaliza el 30&nbsp;% de la utilidad neta y se declaran dividendos por S/&nbsp;40&nbsp;000. Calcule la reserva legal del año y elabore el ECPN. ¿Qué pasaría si se usara el capital inicial para el tope?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Capital al cierre</p>
+      <div class="math">\[250\,000+30\%\times200\,000=250\,000+60\,000=310\,000\]</div>
+      <p class="paso">Paso 2 · Reserva legal</p>
+      <div class="math">\[\text{tope}=62\,000\qquad\text{espacio}=62\,000-45\,000=17\,000\qquad10\%\times200\,000=20\,000\;\Rightarrow\;\am{17\,000}\]</div>
+      <p>Con el capital inicial el tope sería 50&nbsp;000 y solo cabrían S/&nbsp;5&nbsp;000: es lo que hizo el solucionario del ejercicio 2. Con el criterio del curso (capital al cierre) son S/&nbsp;17&nbsp;000. El total del patrimonio es el mismo en los dos casos; cambia cuánto queda en resultados acumulados.</p>
+      <p class="paso">Paso 3 · ECPN</p>
+      <div class="ctab-wrap"><table class="ctab eeff sticky" data-check="fin=chk">
+<caption>Inversiones Chimbote S.A.C.<small>Estado de cambios en el patrimonio neto · del 01 de enero al 31 de diciembre de 2025 · en soles</small></caption>
+<thead><tr><th>Concepto</th><th class="n">Capital social</th><th class="n">Reserva legal</th><th class="n">Resultados acumulados</th><th class="n">Total</th></tr></thead>
+<tbody>
+<tr class="sub"><td>Saldo inicial</td><td class="n">250 000</td><td class="n">45 000</td><td class="n">80 000</td><td class="n">375 000</td></tr>
+<tr><td>Utilidad neta del ejercicio</td><td class="n"></td><td class="n"></td><td class="n">200 000</td><td class="n">200 000</td></tr>
+<tr><td>Capitalización de utilidades (30 %)</td><td class="n">60 000</td><td class="n"></td><td class="n">(60 000)</td><td class="n">0</td></tr>
+<tr><td>Dividendos declarados</td><td class="n"></td><td class="n"></td><td class="n">(40 000)</td><td class="n">(40 000)</td></tr>
+<tr><td>Reserva legal del periodo</td><td class="n"></td><td class="n">17 000</td><td class="n">(17 000)</td><td class="n">0</td></tr>
+<tr class="tot" data-k="fin"><td>Saldo final</td><td class="n">310 000</td><td class="n">62 000</td><td class="n">163 000</td><td class="n">535 000</td></tr>
+<tr class="hl" data-k="chk"><td>Comprobación: inicial + UN − dividendos</td><td></td><td></td><td></td><td class="n">535 000</td></tr>
+</tbody></table></div>
+<p class="ctab-hint">Desliza la tabla para ver todas las columnas.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Reserva legal del año S/&nbsp;17&nbsp;000 (con el capital inicial saldrían S/&nbsp;5&nbsp;000). Saldos finales: capital S/&nbsp;310&nbsp;000; reserva legal S/&nbsp;62&nbsp;000; resultados acumulados S/&nbsp;163&nbsp;000; total S/&nbsp;535&nbsp;000.</div>
+  </article>
+
+  <h2 class="ex-group" id="grp-patrimonio-e3">Parecidos al ejercicio 3</h2>
+  <article class="ej ex" id="ex-pn3-1">
+    <div class="ej-head"><span class="num">3.1</span><h3>De la utilidad antes de impuestos a la reserva</h3><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-reservas" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn3">Parecido al ejercicio 3 ↑</button></span></div>
+    <div class="enun">Una empresa tiene utilidad antes del impuesto a la renta de S/&nbsp;300 000, capital social al cierre de S/&nbsp;500 000 y reserva legal inicial de S/&nbsp;60 000. Tasa del impuesto: 29.5&nbsp;%. Reserva legal 10&nbsp;% con tope de 20&nbsp;% del capital. ¿Cuánto se registra como reserva legal del año?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Utilidad neta</p>
+      <div class="math">\[\text{IR}=29.5\%\times300\,000=88\,500\qquad\ve{\text{UN}}=211\,500\]</div>
+      <p class="paso">Paso 2 · El 10 % y el espacio</p>
+      <div class="math">\[10\%\times211\,500=21\,150\qquad\text{tope}=100\,000\qquad\text{espacio}=100\,000-60\,000=40\,000\]</div>
+      <div class="math">\[\min(21\,150;\;40\,000)=\am{21\,150}\]</div>
+      <p>Cabe el 10&nbsp;% completo.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Reserva legal del año: S/&nbsp;21 150 (utilidad neta S/&nbsp;211 500).</div>
+  </article>
+
+  <article class="ej ex" id="ex-pn3-2">
+    <div class="ej-head"><span class="num">3.2</span><h3>Tasa de 30 % y tope que limita</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-reservas" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn3">Parecido al ejercicio 3 ↑</button></span></div>
+    <div class="enun">Una empresa tiene utilidad antes del impuesto a la renta de S/&nbsp;420 000, capital social al cierre de S/&nbsp;200 000 y reserva legal inicial de S/&nbsp;22 000. Tasa del impuesto: 30&nbsp;%. Reserva legal 10&nbsp;% con tope de 20&nbsp;% del capital. ¿Cuánto se registra como reserva legal del año?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Utilidad neta</p>
+      <div class="math">\[\text{IR}=30\%\times420\,000=126\,000\qquad\ve{\text{UN}}=294\,000\]</div>
+      <p class="paso">Paso 2 · El 10 % y el espacio</p>
+      <div class="math">\[10\%\times294\,000=29\,400\qquad\text{tope}=40\,000\qquad\text{espacio}=40\,000-22\,000=18\,000\]</div>
+      <div class="math">\[\min(29\,400;\;18\,000)=\am{18\,000}\]</div>
+      <p>Manda el tope: no cabe el 10&nbsp;% completo.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Reserva legal del año: S/&nbsp;18 000 (utilidad neta S/&nbsp;294 000).</div>
+  </article>
+
+  <h2 class="ex-group" id="grp-patrimonio-e4">Parecidos al ejercicio 4</h2>
+  <article class="ej ex" id="ex-pn4-1">
+    <div class="ej-head"><span class="num">4.1</span><h3>Balance constructivo con utilidad</h3><span class="dif d2" title="Dificultad: intermedio" aria-label="Dificultad: intermedio"><i></i><i></i><i></i>Intermedio</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-reservas" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn4">Parecido al ejercicio 4 ↑</button></span></div>
+    <div class="enun">En el balance constructivo de una empresa, las columnas del estado de resultados suman S/&nbsp;90&nbsp;000 en el debe y S/&nbsp;150&nbsp;000 en el haber. La reserva legal inicial es S/&nbsp;12&nbsp;000 y el capital social final, S/&nbsp;80&nbsp;000. IR 29.5&nbsp;%, reserva legal 10&nbsp;%. Calcule la utilidad neta y el incremento de la reserva legal.</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Utilidad antes de impuestos</p>
+      <div class="math">\[150\,000-90\,000=60\,000\qquad\text{IR}=17\,700\qquad\ve{\text{UN}}=42\,300\]</div>
+      <p class="paso">Paso 2 · Reserva</p>
+      <div class="math">\[10\%\times42\,300=4\,230\qquad\text{tope}=16\,000\qquad\text{espacio}=16\,000-12\,000=4\,000\;\Rightarrow\;\am{4\,000}\]</div>
+    </div>
+    <div class="resp"><b>Respuesta</b>Utilidad neta S/&nbsp;42&nbsp;300; reserva legal del año S/&nbsp;4&nbsp;000.</div>
+  </article>
+
+  <article class="ej ex" id="ex-pn4-2">
+    <div class="ej-head"><span class="num">4.2</span><h3>Cuando hay pérdida</h3><span class="dif d1" title="Dificultad: básico" aria-label="Dificultad: básico"><i></i><i></i><i></i>Básico</span><span class="head-btns"><button class="teo-btn" type="button" data-teo="t-pn-reservas t-pn-ecpn" aria-expanded="false">Teoría</button><button class="sim-btn" type="button" data-goto="pn4">Parecido al ejercicio 4 ↑</button></span></div>
+    <div class="enun">En el balance constructivo de otra empresa, las columnas del estado de resultados suman S/&nbsp;250&nbsp;000 en el debe y S/&nbsp;210&nbsp;000 en el haber. Reserva legal inicial S/&nbsp;5&nbsp;000; capital S/&nbsp;100&nbsp;000. IR 29.5&nbsp;%, reserva legal 10&nbsp;%. ¿Cuánto es el impuesto, la reserva del año y qué pasa con resultados acumulados?</div>
+    <div class="sol">
+      <p class="paso">Paso 1 · Resultado</p>
+      <div class="math">\[210\,000-250\,000=-40\,000\]</div>
+      <p>El debe (gastos) es mayor que el haber (ingresos): hay <b>pérdida</b> de S/&nbsp;40&nbsp;000. Sin utilidad no se calcula impuesto a la renta (en este curso) ni reserva legal.</p>
+      <p class="paso">Paso 2 · Efecto en el patrimonio</p>
+      <p>La pérdida entra al ECPN como (40&nbsp;000) en resultados acumulados. La reserva legal queda en S/&nbsp;5&nbsp;000.</p>
+    </div>
+    <div class="resp"><b>Respuesta</b>Impuesto S/&nbsp;0; reserva legal del año S/&nbsp;0; resultados acumulados bajan S/&nbsp;40&nbsp;000.</div>
+  </article>
+
+</div>

@@ -18,6 +18,8 @@ Cada ejercicio indica su dificultad: básico, intermedio o avanzado.
 
 - **Mate Nive** (propedéutico en matemáticas, Universidad del Pacífico, 2026-0): Unidad 4 (parábolas, circunferencias, oferta y demanda), Unidad 5 (magnitudes proporcionales, interés, progresiones y sumatorias) y **Final**, una página de repaso con todos los ejemplos de la Unidad 5 agrupados por tema y las preguntas del repaso de clase.
 
+- **Fundamentos de Contabilidad** (160092, Universidad del Pacífico, preparado para 2027 con el material de 2023-2 a 2026-1): seis unidades, una por evaluación: ecuación contable y ESF (PC1); estado de resultados, cambios en el patrimonio y flujo de efectivo (PC2 y parcial); registro de transacciones (PC3); ajustes, balance constructivo y cierre (PC4); costos, CVU y análisis financiero (PC5); PCGA y repaso del final (con los finales 2026-1, 2026-0 y 2025-1 resueltos). Los 16 temas de contenido tienen un video de Manim en su teoría (el repaso del final no), y cuatro preguntas de 2026-1 (PC1, PC2, PC4 y PC5) tienen además un video resuelto en su solucionario.
+
 ## Estructura
 
 ```
@@ -41,6 +43,18 @@ tools/final-extra.html       artículos propios de la página Final (los que no 
 material/                    PDF de unidades, apuntes y compendios (solo local, no se sube)
                              GitHub Pages publica docs/ de la rama main
 ```
+
+### Fundamentos de Contabilidad
+
+```
+tools/funda-conta/KIT.md        formato, colores por elemento y criterios del curso (leer antes de editar)
+tools/funda-conta/src/uN/       generadores de cada unidad: python -X utf8 tools/funda-conta/src/uN/<gen|build>.py
+tools/funda-conta/check.py      comprueba que cada asiento cuadre (td.d = td.h) y las igualdades data-check
+tools/funda-conta/videos.py     copia los videos de manim_lab en 720p a docs/funda-conta/videos/ y los inserta en la teoría
+docs/js/funda-conta/uN-int.js   elementos interactivos de cada unidad
+```
+
+Después de regenerar una unidad: `python tools/funda-conta/check.py docs/funda-conta/unidad-N.html`, `python tools/funda-conta/videos.py` y `python tools/sync.py`.
 
 Después de agregar o cambiar una unidad, un tema o un ejercicio, correr `python tools/sync.py` para actualizar la barra de unidades, las tarjetas del curso, los conteos, el índice de búsqueda y la página Final. La página Final no se edita a mano: sus soluciones se cambian en la unidad y se vuelve a correr `sync.py`.
 
